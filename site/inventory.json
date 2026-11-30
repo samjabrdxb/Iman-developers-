@@ -1,5 +1,5 @@
 {
- "inventoryDate": "2026-11-27",
+ "inventoryDate": "2026-11-30",
  "plans": {
   "unspecified": {
    "label": "Payment plan on request",
@@ -87,21 +87,6 @@
      "status": "Available"
     },
     {
-     "no": "G04",
-     "floor": "Ground Floor",
-     "cat": "Apartment",
-     "type": "One Bedroom with study",
-     "view": "Community View",
-     "suite": 678.0,
-     "balcony": 235.0,
-     "area": 913.0,
-     "op": 2191188.0,
-     "plan": "113",
-     "planImg": "assets/plans/113-residences-G04.webp",
-     "planSrc": "https://drive.google.com/file/d/1ORrbfM9fBBQTNqRdIEnkAdh4dVnxTuMa/view?usp=drivesdk",
-     "status": "Available"
-    },
-    {
      "no": "102",
      "floor": "1st Floor",
      "cat": "Apartment",
@@ -128,6 +113,21 @@
      "op": 2761321.0,
      "plan": "113",
      "planImg": "assets/plans/113-residences-105.webp",
+     "planSrc": "https://drive.google.com/file/d/14I4QaxLJqaMbk2KAaDpvrCWl3zK3YP-B/view?usp=drivesdk",
+     "status": "Available"
+    },
+    {
+     "no": "106",
+     "floor": "1st Floor",
+     "cat": "Apartment",
+     "type": "Four Bedroom Duplex with pool",
+     "view": "Community View",
+     "suite": 2074.0,
+     "balcony": 458.0,
+     "area": 2532.0,
+     "op": 5443094.0,
+     "plan": "113",
+     "planImg": "assets/plans/113-residences-106.webp",
      "planSrc": "https://drive.google.com/file/d/14I4QaxLJqaMbk2KAaDpvrCWl3zK3YP-B/view?usp=drivesdk",
      "status": "Available"
     },
@@ -162,17 +162,17 @@
      "status": "Available"
     },
     {
-     "no": "206",
+     "no": "205",
      "floor": "2nd Floor",
      "cat": "Apartment",
      "type": "Two Bedroom",
      "view": "Community View",
-     "suite": 931.0,
-     "balcony": 186.0,
-     "area": 1117.0,
-     "op": 2737370.0,
+     "suite": 889.0,
+     "balcony": 394.0,
+     "area": 1283.0,
+     "op": 3015945.0,
      "plan": "113",
-     "planImg": "assets/plans/113-residences-206.webp",
+     "planImg": "assets/plans/113-residences-205.webp",
      "planSrc": "https://drive.google.com/file/d/1M4qKp7eOjtMVceUKXYRjTuWcjheJuPWb/view?usp=drivesdk",
      "status": "Available"
     },
@@ -222,33 +222,33 @@
      "status": "Available"
     },
     {
-     "no": "409",
-     "floor": "4th Floor",
+     "no": "606",
+     "floor": "6th Floor",
      "cat": "Apartment",
      "type": "Two Bedroom",
      "view": "Community View",
-     "suite": 909.0,
-     "balcony": 190.0,
-     "area": 1099.0,
-     "op": 2748026.0,
+     "suite": 930.0,
+     "balcony": 218.0,
+     "area": 1148.0,
+     "op": 2915300.0,
      "plan": "113",
-     "planImg": "assets/plans/113-residences-409.webp",
-     "planSrc": "https://drive.google.com/file/d/14l7LBh6J6z7dndTz1h4FZbyrDH8ehJBm/view?usp=drivesdk",
+     "planImg": "assets/plans/113-residences-606.webp",
+     "planSrc": "https://drive.google.com/file/d/1WM0qyAkaZMV-u3BvdkY2nIJUwqiGTzT-/view?usp=drivesdk",
      "status": "Available"
     },
     {
-     "no": "410",
-     "floor": "4th Floor",
+     "no": "709",
+     "floor": "7th Floor",
      "cat": "Apartment",
      "type": "Three Bedroom with Study",
      "view": "Pool/Community View",
      "suite": 1550.0,
      "balcony": 460.0,
      "area": 2010.0,
-     "op": 4302434.0,
+     "op": 4362515.0,
      "plan": "113",
-     "planImg": "assets/plans/113-residences-410.webp",
-     "planSrc": "https://drive.google.com/file/d/14l7LBh6J6z7dndTz1h4FZbyrDH8ehJBm/view?usp=drivesdk",
+     "planImg": "assets/plans/113-residences-709.webp",
+     "planSrc": "https://drive.google.com/file/d/1otoRhNFp4WVMneU-zL_uM-nzX9iTX9F6/view?usp=drivesdk",
      "status": "Available"
     },
     {
@@ -280,25 +280,10 @@
      "planImg": "assets/plans/113-residences-802.webp",
      "planSrc": "https://drive.google.com/file/d/144lJd42fCeVuxHPmNKXdCYvbY85eHozo/view?usp=drivesdk",
      "status": "Available"
-    },
-    {
-     "no": "106",
-     "floor": "1st Floor",
-     "cat": "Apartment",
-     "type": "Four Bedroom Duplex with pool",
-     "view": "Community View",
-     "suite": 2074.0,
-     "balcony": 458.0,
-     "area": 2532.0,
-     "op": 5443094.0,
-     "plan": "113",
-     "planImg": "assets/plans/113-residences-106.webp",
-     "planSrc": "https://drive.google.com/file/d/14I4QaxLJqaMbk2KAaDpvrCWl3zK3YP-B/view?usp=drivesdk",
-     "status": "Available"
     }
    ],
    "discount": 0.06,
-   "listDate": "2026-11-16",
+   "listDate": "2026-11-30",
    "cash": 0.16
   },
   {

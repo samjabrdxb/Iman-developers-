@@ -36,7 +36,7 @@ body{{width:var(--w);height:var(--h);background:#f6f1e9;color:#2a1f17;font-famil
 .bonus .row b small{{font-size:.45em;color:#d9b27c;margin-right:6px;vertical-align:.5em;font-family:Figtree;font-weight:800}}
 .bonus .row span{{display:block;font-size:var(--md2);font-weight:700;color:#e9dfcf;margin-top:4px}}
 .from .k{{font-size:var(--sl);font-weight:900;letter-spacing:.2em;color:#a8763e;margin-bottom:10px}}
-.fr{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}}
+.fr{{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}}
 .fr div{{border-left:2px solid #a8763e;padding-left:12px}} .fr span{{display:block;font-size:var(--md2);color:#8a7560}} .fr b{{font-size:var(--fb);font-weight:800}}
 .line{{display:flex;justify-content:space-between;gap:16px;font-size:var(--md2);color:#5c4a3a;border-top:1px solid #e3d6c2;padding-top:var(--lp)}}
 .line b{{color:#2a1f17}}
@@ -54,8 +54,8 @@ body = f"""<div class=hero><img src="file://{IMG}" alt=""><div class=pill>NEW OF
  <div class=bonus><div class=k>AGENCY CASH BONUS<em>by unit type</em></div>
   <div class=row><div><b><small>AED</small>25K</b><span>2 Bedrooms</span></div><div><b><small>AED</small>35K</b><span>3 Bedrooms</span></div><div><b><small>AED</small>50K</b><span>4 Bedrooms</span></div></div></div>
  <div class=from><div class=k>PRICES FROM · AFTER 6% DISCOUNT</div><div class=fr>
-  <div><span>1 BR + Study</span><b>AED 2.06M</b></div><div><span>2 Bedrooms</span><b>AED 2.57M</b></div><div><span>3 Bedrooms</span><b>AED 3.58M</b></div><div><span>4 BR Duplex</span><b>AED 5.12M</b></div></div></div>
- <div class=line><span>Only <b>15 units</b> left</span><span>Handover <b>Q2 2029</b></span></div>
+  <div><span>2 Bedrooms</span><b>AED 2.60M</b></div><div><span>3 Bedrooms</span><b>AED 3.58M</b></div><div><span>4 BR Duplex</span><b>AED 5.12M</b></div></div></div>
+ <div class=line><span>Only <b>14 units</b> left</span><span>Handover <b>Q2 2029</b></span></div>
  <div class=agent><img src="file://{SAM}" alt=""><div><div class=n>Sam Jabr</div><div class=r>Senior Sales Manager · IMAN Developers</div></div>
   <div class=p><small>CALL / WHATSAPP</small><b>+971 50 175 2771</b></div></div>
 </div>"""
