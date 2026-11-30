@@ -27,7 +27,8 @@ PROJECTS = [
     dict(match="ELEMENT", name="The Element by IMAN", area="Dubai Science Park", img="img/the-element.jpg",
          offer=["EOI now open", "4% pre-launch discount", "40/60 payment plan", "7% commission"],
          eoi="EOI AED 50K, refundable", bonus="EOI: AED 50,000 · 100% refundable · first come, first served",
-         plan="40/60", cash=None, plans="the-element", loc="https://www.google.com/maps/search/?api=1&query=Dubai+Science+Park", mkt=None,
+         plan="40/60", cash=None, plans="the-element", loc="https://www.google.com/maps/search/?api=1&query=Dubai+Science+Park",
+         mkt="https://drive.google.com/drive/folders/1qFHNVeMhbD7OXNO3-tqlyje8dKefQH8K",
          schedule=[(40, "In instalments during construction", "40% construction"), (60, "On handover", "60% handover")]),
     dict(match="113", name="113 Residences", area="Al Sufouh Gardens", img="img/113-residences.jpg", handover="Q2 2029",
          offer=["6% discount", "40/60 payment plan", "16% off full cash", "7% commission"],
@@ -342,7 +343,7 @@ def overview(parts):
     gone = list({p["plans"]: p for p in PROJECTS if p["plans"] not in live}.values())
     cards += "".join(f"""<div class="pcard sold"><img src="{jpg(os.path.join(SITE, p['img']), 900)}" alt="">
   <div class=pcb><div class=eb>{e(p['area'])}</div><h3>{e(p['name'].split(' · ')[0])}</h3><div class=so>Sold out</div>
-  <div class=pn>Ask Sam about upcoming releases</div></div></div>""" for p in gone)
+  <div class=pn>Ask Sam about upcoming releases</div>{f"<a class=go href='{p['mkt']}'>Brochure &amp; marketing ↗</a>" if p.get('mkt') else ''}</div></div>""" for p in gone)
     c = COMING
     # The Element is in PROJECTS now: live it has its own card, sold out it shows in the sold-out cards, so no "coming soon" box.
     live_el = any(p["match"] == "ELEMENT" for p in PROJECTS)
