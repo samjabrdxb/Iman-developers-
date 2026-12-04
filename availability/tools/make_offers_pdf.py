@@ -221,7 +221,7 @@ def card(p, units):
 def tiles(p):
     sch = p["schedule"]
     t = '<span class=arr>›</span>'.join(f"<div class=tile><b>{pc}%</b><span>{e(lbl)}</span></div>" for pc, lbl, _ in sch)
-    shade = ["#c0866d", "#d6a893", "#e8cbbd", "#f3e4dc"]
+    shade = ["#c4955a", "#d9b27c", "#e9d3b0", "#f3e7d3"]
     bar = "".join(f"<i style='flex:{pc};background:{shade[min(i, 3)] if pc < 50 or i < len(sch) - 1 else '#fff'}'></i>" for i, (pc, _, _) in enumerate(sch))
     return f"<div class=tiles>{t}</div><div class=bar>{bar}</div>"
 
@@ -366,46 +366,46 @@ CSS = f"""
 @font-face{{font-family:Figtree;src:url(file://{TOOLS}/figtree.woff2) format('woff2');font-weight:300 900}}
 @page{{size:A4 landscape;margin:0 0 11mm}}
 @page cover{{margin:0}}
-:root{{--g:#1d3f2b;--g2:#16301f;--c:#c0866d;--cd:#9a5f48;--cr:#f6f3ee;--ln:#e3e8e2;--mu:#5b6b60}}
+:root{{--g:#2a1f17;--g2:#211812;--c:#c4955a;--cd:#a8763e;--cr:#f6f1e9;--ln:#e3d6c2;--mu:#8a7560}}
 *{{box-sizing:border-box}}
-body{{margin:0;font:9pt/1.4 Figtree,'DejaVu Sans',sans-serif;color:#17251c}}
+body{{margin:0;font:9pt/1.4 Figtree,'DejaVu Sans',sans-serif;color:#2a1f17}}
 h1,h2,h3{{font-family:Marcellus,'DejaVu Serif',serif;font-weight:400;margin:0;line-height:1.05}}
 a{{color:inherit}}
 .eb{{font-size:7pt;letter-spacing:.16em;text-transform:uppercase;color:var(--cd);font-weight:700}}
 .og{{display:inline-block;border:1px solid var(--c);color:var(--c);border-radius:99px;padding:0 7px;font-size:7pt;font-weight:800;letter-spacing:.08em;vertical-align:2px}}
 .logo{{color:var(--c);font-family:Marcellus,serif;letter-spacing:.42em;font-size:20pt;line-height:1}}
 .logo small{{display:block;font-size:6pt;letter-spacing:.62em;margin-top:5px}}
-.cover{{page:cover;position:relative;width:297mm;height:210mm;overflow:hidden;background:var(--g2);color:#f2f5f0}}
+.cover{{page:cover;position:relative;width:297mm;height:210mm;overflow:hidden;background:var(--g2);color:#f6f1e9}}
 .stack{{position:absolute;right:0;top:0;width:47%;height:201mm;display:flex;flex-direction:column;gap:3px;background:var(--c);padding-left:3px}}
 .cpanel{{flex:1;position:relative;overflow:hidden;display:block;text-decoration:none}}
 .cpanel img{{width:100%;height:100%;object-fit:cover;display:block}}
-.cap{{position:absolute;left:0;bottom:0;background:var(--g2);color:#f2f5f0;padding:6px 12px 7px;border-top-right-radius:10px;font-size:8.5pt;line-height:1.35}}
+.cap{{position:absolute;left:0;bottom:0;background:var(--g2);color:#f6f1e9;padding:6px 12px 7px;border-top-right-radius:10px;font-size:8.5pt;line-height:1.35}}
 .cap b{{color:var(--c)}} .cap .cn{{display:block;font-family:Marcellus,serif;font-weight:400;font-size:13pt;color:#fff}}
 .cin{{position:relative;height:100%;padding:16mm 14mm 20mm 16mm;display:flex;flex-direction:column;justify-content:space-between;width:53%}}
 .ct .eb{{color:var(--c)}} .ct h1{{font-size:46pt;margin:8px 0 10px}}
-.cp{{color:#c9d6cc;font-size:11pt}}
+.cp{{color:#d8cbb8;font-size:11pt}}
 .hl3{{list-style:none;padding:0;margin:16px 0 0;display:flex;gap:10px}}
-.hl3 li{{border:1px solid #8a6a55;border-radius:10px;padding:8px 12px;font-size:8pt;color:#c9d6cc;text-transform:uppercase;letter-spacing:.08em}}
+.hl3 li{{border:1px solid #8a6a45;border-radius:10px;padding:8px 12px;font-size:8pt;color:#d8cbb8;text-transform:uppercase;letter-spacing:.08em}}
 .hl3 b{{display:block;font-family:Marcellus,serif;font-size:19pt;color:var(--c);letter-spacing:0;text-transform:none}}
 .cnote{{margin-top:14px;background:var(--c);color:#1b120d;border-radius:10px;padding:8px 13px;font-weight:700;font-size:11pt;width:max-content;max-width:100%}}
 .cnote b{{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;margin-right:10px}}
-.me{{display:flex;align-items:center;gap:12px;background:#24452f;border:1px solid #3a5a45;border-radius:14px;padding:10px 16px 10px 10px;width:max-content}}
+.me{{display:flex;align-items:center;gap:12px;background:#3a2c21;border:1px solid #5a4636;border-radius:14px;padding:10px 16px 10px 10px;width:max-content}}
 .me img{{width:62px;height:62px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:2px solid var(--c)}}
-.me b{{font-size:13pt}} .me span{{color:#c9d6cc;font-size:8.5pt}} .me a{{color:#fff;font-weight:700;text-decoration:none;font-size:10pt}}
-.band{{background:var(--g);color:#f2f5f0;padding:9mm 12mm 6mm;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--c)}}
-.band h2{{font-size:24pt}} .bs{{color:#c9d6cc;font-size:9pt;margin-top:4px}}
-a.toc{{color:#f2f5f0;font-weight:700;font-size:8.5pt;text-decoration:none;border:1px solid #6f8a78;border-radius:99px;padding:3px 11px}}
+.me b{{font-size:13pt}} .me span{{color:#d8cbb8;font-size:8.5pt}} .me a{{color:#fff;font-weight:700;text-decoration:none;font-size:10pt}}
+.band{{background:var(--g);color:#f6f1e9;padding:9mm 12mm 6mm;display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--c)}}
+.band h2{{font-size:24pt}} .bs{{color:#d8cbb8;font-size:9pt;margin-top:4px}}
+a.toc{{color:#f6f1e9;font-weight:700;font-size:8.5pt;text-decoration:none;border:1px solid #9a8670;border-radius:99px;padding:3px 11px}}
 .over,.proj{{break-before:page}}
 .cards{{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;padding:8mm 12mm 0}}
 .pcard.sold img{{filter:grayscale(1);opacity:.75}}
-.so{{display:inline-block;margin:6px 0;background:#7b4a37;color:#fff;border-radius:99px;padding:3px 12px;font-weight:800;font-size:9pt;letter-spacing:.08em;text-transform:uppercase}}
+.so{{display:inline-block;margin:6px 0;background:#8a5a2b;color:#fff;border-radius:99px;padding:3px 12px;font-weight:800;font-size:9pt;letter-spacing:.08em;text-transform:uppercase}}
 .pcard{{display:block;text-decoration:none;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:#fff}}
 .pcard img{{width:100%;height:30mm;object-fit:cover;display:block}}
 .pcb{{padding:9px 11px 11px}} .pcb h3{{font-size:13.5pt;margin:3px 0 4px}}
-.pn{{font-size:8.5pt;color:var(--mu)}} .pn b{{color:#17251c}}
+.pn{{font-size:8.5pt;color:var(--mu)}} .pn b{{color:#2a1f17}}
 .pf{{font-family:Marcellus,serif;font-size:15pt;color:var(--g);margin:5px 0 6px}} .pf span{{font-family:Figtree,sans-serif;font-size:7.5pt;color:var(--mu);text-transform:uppercase;letter-spacing:.1em}}
 .chips{{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px}}
-.chips li{{background:#eaf0e9;color:var(--g);border-radius:99px;padding:2px 8px;font-weight:700;font-size:7.5pt}}
+.chips li{{background:#efe6d8;color:var(--g);border-radius:99px;padding:2px 8px;font-weight:700;font-size:7.5pt}}
 .chips li:first-child{{background:var(--c);color:#1b120d}}
 .go{{margin-top:8px;font-weight:800;color:var(--cd);font-size:8.5pt}}
 .row2{{display:grid;grid-template-columns:1.45fr 1fr;gap:9px;padding:9px 12mm 0}} .row2.one{{grid-template-columns:1fr}}
@@ -413,7 +413,7 @@ a.toc{{color:#f2f5f0;font-weight:700;font-size:8.5pt;text-decoration:none;border
 .soon img{{width:42%;object-fit:cover}} .soon>div{{padding:10px 12px 10px 0}} .soon h3{{font-size:14pt;margin:3px 0 4px}}
 .soon ul{{margin:0;padding-left:15px;font-size:8.5pt}} .soon a{{display:inline-block;margin-top:7px;font-weight:800;color:var(--cd);text-decoration:none}}
 .how{{border:1px solid var(--ln);border-radius:12px;padding:11px 13px}} .how ol{{margin:5px 0 0;padding-left:16px;font-size:8.5pt}}
-.allmkt{{display:block;margin-top:8px;background:var(--g);color:#f2f5f0;border-radius:8px;padding:6px 10px;font-weight:800;font-size:8.5pt;text-decoration:none}}
+.allmkt{{display:block;margin-top:8px;background:var(--g);color:#f6f1e9;border-radius:8px;padding:6px 10px;font-weight:800;font-size:8.5pt;text-decoration:none}}
 .ok{{font-size:7pt;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--cd)}}
 .bonus{{background:var(--c);color:#1b120d;border-radius:8px;padding:6px 10px;font-weight:800;font-size:9pt;margin-bottom:9px;display:inline-block}}
 .offerbox .bonus{{margin:8px 0 0}}
@@ -422,10 +422,10 @@ a.toc{{color:#f2f5f0;font-weight:700;font-size:8.5pt;text-decoration:none;border
 .facts{{display:flex;flex-direction:column;justify-content:space-between;border-left:3px solid var(--c);padding-left:10px}}
 .facts b{{display:block;font-family:Marcellus,serif;font-size:14pt;color:var(--g);font-weight:400;line-height:1.1}}
 .facts span{{font-size:6.8pt;text-transform:uppercase;letter-spacing:.1em;color:var(--mu);font-weight:700}}
-.offerbox{{background:var(--g);color:#f2f5f0;border-radius:12px;padding:11px 13px}}
-.offerbox .ok{{color:var(--c)}} .offerbox .chips{{margin-top:5px}} .offerbox .chips li{{background:#34573f;color:#fff}} .offerbox .chips li:first-child{{background:var(--c);color:#1b120d}}
+.offerbox{{background:var(--g);color:#f6f1e9;border-radius:12px;padding:11px 13px}}
+.offerbox .ok{{color:var(--c)}} .offerbox .chips{{margin-top:5px}} .offerbox .chips li{{background:#4a3a2c;color:#fff}} .offerbox .chips li:first-child{{background:var(--c);color:#1b120d}}
 .tiles{{display:flex;align-items:center;gap:3px;margin-top:6px}}
-.tile{{flex:1;background:#fbf8f4;color:#17251c;border-radius:8px;padding:5px 4px;text-align:center}}
+.tile{{flex:1;background:#fbf8f2;color:#2a1f17;border-radius:8px;padding:5px 4px;text-align:center}}
 .tile b{{display:block;font-size:14pt;color:var(--g);line-height:1.05}} .tile span{{font-size:6.5pt;line-height:1.15;display:block}}
 .arr{{color:var(--c);font-weight:900}}
 .bar{{display:flex;height:5px;border-radius:3px;overflow:hidden;margin-top:6px;gap:1px}}
@@ -433,20 +433,20 @@ a.toc{{color:#f2f5f0;font-weight:700;font-size:8.5pt;text-decoration:none;border
 .hint{{margin:7px 12mm 0;font-size:7.5pt;color:var(--mu)}}
 table.units{{width:calc(100% - 24mm);margin:4px 12mm 0;border-collapse:collapse;font-size:8.2pt}}
 .units thead{{display:table-header-group}}
-.units th{{background:var(--g);color:#f2f5f0;text-align:left;padding:5px 5px;font-weight:700;font-size:7pt;white-space:nowrap}}
-.units th.hl{{background:var(--c);color:#1b120d}} .units th.ca{{background:#7b4a37}} .units th.co{{background:#2f5a40}}
+.units th{{background:var(--g);color:#f6f1e9;text-align:left;padding:5px 5px;font-weight:700;font-size:7pt;white-space:nowrap}}
+.units th.hl{{background:var(--c);color:#1b120d}} .units th.ca{{background:#8a5a2b}} .units th.co{{background:#3a2c21}}
 .units td{{padding:3.6px 5px;border-bottom:1px solid var(--ln);font-variant-numeric:tabular-nums;white-space:nowrap}}
 .units tr{{break-inside:avoid}}
-.units tr.grp td{{background:var(--cr);font-weight:800;color:var(--g);padding-top:5px;font-size:8pt;border-bottom:1px solid #d9d2c6}} .grp span{{font-weight:600;color:var(--mu)}}
-.units td.lp{{color:#8a958d;text-decoration:line-through;text-decoration-color:rgba(138,149,141,.5)}}
-.units td.hl{{font-weight:800;color:var(--g);background:#fbf3ee}} .units td.ca{{font-weight:700;color:var(--cd)}} .units td.co{{font-weight:700;color:#2f5a40}}
+.units tr.grp td{{background:var(--cr);font-weight:800;color:var(--g);padding-top:5px;font-size:8pt;border-bottom:1px solid #ddd0bd}} .grp span{{font-weight:600;color:var(--mu)}}
+.units td.lp{{color:#9a8b7a;text-decoration:line-through;text-decoration-color:rgba(138,149,141,.5)}}
+.units td.hl{{font-weight:800;color:var(--g);background:#fbf6ee}} .units td.ca{{font-weight:700;color:var(--cd)}} .units td.co{{font-weight:700;color:#3a2c21}}
 .r{{text-align:right}} .units th.r{{text-align:right}} .b{{font-weight:700}}
 a.ulink{{display:inline-block;min-width:44px;text-align:center;background:var(--g);color:#fff;border-radius:5px;padding:1px 6px;font-weight:800;text-decoration:none}}
 .note{{margin:12px 12mm 0;font-size:7pt;color:var(--mu);border-top:1px solid var(--ln);padding-top:6px}}
 .imanlist{{break-before:page;padding:7mm 12mm 0}}
 .imanlist h2{{font-size:16pt;margin-bottom:8px;color:var(--g)}}
 .imanlist table{{width:100%;border-collapse:collapse;font-size:7.6pt}}
-.imanlist th{{background:#d9ead3;text-align:left;padding:4px 5px;font-size:7.5pt}}
+.imanlist th{{background:#f0e4cf;text-align:left;padding:4px 5px;font-size:7.5pt}}
 .imanlist td{{padding:2px 5px;border-bottom:1px solid var(--ln);font-variant-numeric:tabular-nums}}
 .imanlist tr{{break-inside:avoid}}
 .unitpage{{break-before:page;display:grid;grid-template-columns:100mm 1fr;gap:10mm;padding:9mm 12mm 0;height:199mm}}
@@ -455,13 +455,13 @@ a.back{{display:inline-block;font-size:8.5pt;font-weight:800;color:var(--g);bord
 .ufacts{{display:flex;flex-wrap:wrap;gap:5px 18px;margin:9px 0;padding:7px 0;border-block:1px solid var(--ln)}}
 .ufacts dt{{font-size:6.5pt;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}} .ufacts dd{{margin:0;font-weight:700;font-size:8.5pt}}
 .card{{border:1px solid var(--ln);border-radius:12px;padding:9px 12px;margin-bottom:7px}}
-.card.alt{{background:var(--g);color:#f2f5f0;border-color:var(--g)}}
+.card.alt{{background:var(--g);color:#f6f1e9;border-color:var(--g)}}
 .ck{{font-size:7pt;text-transform:uppercase;letter-spacing:.12em;font-weight:800;color:var(--cd)}} .alt .ck{{color:var(--c)}}
 .cv{{font-family:Marcellus,serif;font-size:19pt;margin-top:1px}}
-.cs{{font-size:7.5pt;color:var(--mu)}} .alt .cs{{color:#c9d6cc}}
+.cs{{font-size:7.5pt;color:var(--mu)}} .alt .cs{{color:#d8cbb8}}
 table.sch{{width:100%;border-collapse:collapse;margin-top:5px;font-size:8.3pt}} .sch td{{padding:3px 2px;border-bottom:1px solid var(--ln)}} .sch tr:last-child td{{border:0}}
 .sch td.pc{{font-weight:800;color:var(--cd);width:34px}}
-.comm{{background:#eaf0e9;border-radius:10px;padding:7px 11px;font-size:8.3pt;color:var(--g)}}
+.comm{{background:#efe6d8;border-radius:10px;padding:7px 11px;font-size:8.3pt;color:var(--g)}}
 a.ask{{display:block;text-align:center;margin-top:7px;background:var(--c);color:#1b120d;border-radius:99px;padding:7px 12px;font-weight:800;font-size:9pt;text-decoration:none}}
 .plan{{border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff;height:186mm}}
 .plan img{{max-width:100%;max-height:100%;object-fit:contain}}
@@ -486,12 +486,12 @@ def stamp(doc):
     """Put Sam's name and number at the foot of every page, with a WhatsApp link."""
     for page in doc:
         r = page.rect
-        page.draw_rect(pymupdf.Rect(0, r.height - 26, r.width, r.height), color=None, fill=(0.114, 0.247, 0.169))
+        page.draw_rect(pymupdf.Rect(0, r.height - 26, r.width, r.height), color=None, fill=(0.165, 0.122, 0.090))
         w = pymupdf.get_text_length(AGENT, fontname="helv", fontsize=9)
         page.insert_text(((r.width - w) / 2, r.height - 10), AGENT, fontname="helv", fontsize=9, color=(1, 1, 1))
         num_ = f"{page.number + 1} / {len(doc)}"
         page.insert_text((r.width - 14 - pymupdf.get_text_length(num_, fontname="helv", fontsize=7.5), r.height - 10.5), num_,
-                         fontname="helv", fontsize=7.5, color=(0.75, 0.53, 0.43))
+                         fontname="helv", fontsize=7.5, color=(0.85, 0.70, 0.49))
         page.insert_link({"kind": pymupdf.LINK_URI, "from": pymupdf.Rect(0, r.height - 26, r.width, r.height), "uri": WA})
 
 
