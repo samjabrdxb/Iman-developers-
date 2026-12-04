@@ -10,6 +10,7 @@ Sam Jabr's IMAN Developers portfolio page: projects, prices and available units,
 - `site/img/`, `site/assets/`: photos, project images and floor plans.
 
 - `site/finder.tpl.html`, `site/finder_build.py`: the unit finder for brokers (budget, location, payment plan), published as its own artifact: https://claude.ai/artifact/Eg5NZJCZRwriTRGYLCwTb7. Run `python3 site/finder_build.py` after updating the inventory and publish `site/finder.html` with its images.
+- The partner PDF also has a floor-by-floor page for each 113 floor (same drawings and colours as the floor plans page, from `site/fp113.json`; tap a coloured unit for its unit page).
 - `site/fp113.tpl.html`, `site/fp113_build.py`: the 113 Residences floor plans page (every floor drawn, units coloured by type, sold units hatched, tap a unit for its plan and prices). Floor drawings and unit plans are in `site/assets/fp113/`, made once by `site/fp113_assets.py` from IMAN's brochure PDFs. Run `python3 site/fp113_build.py` after updating the inventory and publish `site/fp113.html` with its images: https://claude.ai/artifact/KU6Q5Wyz8Cp9gsmMk1ed4n
 - `site/finder-ja.html`: the same unit finder in Japanese (with an English button), for brokers in Japan; prices in AED with a yen guide (1 AED ≈ ¥41.5, `JPY` in `site/finder.tpl.html`): https://claude.ai/artifact/T6RPFxW5jAsAzdhcXZzqXX. `site/finder_build.py` writes both pages; publish both after each update.
 

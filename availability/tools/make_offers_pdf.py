@@ -255,6 +255,8 @@ def table(p, units):
 def section(p, units):
     s = stats(p, units)
     links = [f"<a href='{p['loc']}'>Location ↗</a>"] + ([f"<a href='{p['mkt']}'>Brochure &amp; marketing ↗</a>"] if p["mkt"] else [])
+    if p["plans"] == "113-residences" and os.path.exists(FP113):
+        links.insert(0, "<a href='#f113-1'>Floor by floor →</a>")
     facts = [(s["n"], "Units available"), (s["rng"], s["kind"]), ("AED " + money(s["offer"]), f"From, {p['plan']} offer price")] + ([
              ("AED " + money(s["cash"]), "From, full cash price")] if s["cash"] else [])
     if p.get("handover"):
@@ -271,6 +273,59 @@ def section(p, units):
   <p class=hint>{'Sorted by price' if units[0]['type'] == 'Retail' else 'Sorted by bedrooms, then price'}. Tap a unit number for its payment schedule and floor plan.</p>
   {table(p, units)}
 </section>"""
+
+
+FP113 = os.path.join(SITE, "fp113.json")  # 113 floor drawings and traced unit outlines (see site/fp113_assets.py)
+FCOL = {"1 Bedroom": "#4f86d9", "1 Bedroom + Study": "#2f9e8f", "2 Bedroom": "#e3a12f", "2 Bedroom + Study": "#d9603b",
+        "2 Bedroom + Maid": "#8b6a3e", "3 Bedroom + Maid": "#8e5cc2", "3 Bedroom + Study": "#c2508a", "4 Bedroom Duplex + Pool": "#1f7a7a"}
+
+
+def floors(p, units):
+    """113 Residences floor by floor, as on the floor plans page: every unit drawn, available ones coloured by type
+    (tap one for its unit page), sold ones hatched, with the floor's summary beside the drawing."""
+    if p["plans"] != "113-residences" or not os.path.exists(FP113):
+        return ""
+    fp = json.load(open(FP113))["floors"]
+    av = {u["no"]: u for u in units}
+    d = p.get("disc", DISC)
+    nav = lambda cur: "".join(f"<a class='fchip{' on' if f['id'] == cur else ''}{'' if any(x['no'] in av for x in f['units']) else ' none'}' href='#f113-{f['id']}'>"
+                              f"{f['id']}{('<i>' + str(sum(x['no'] in av for x in f['units'])) + '</i>') if any(x['no'] in av for x in f['units']) else ''}</a>" for f in fp)
+    out = []
+    for f in fp:
+        w, h = f["size"]
+        img = jpg(os.path.join(SITE, "assets", "fp113", f"floor-{f['id']}.webp"), 1400)
+        polys, labels, links = "", "", ""
+        for x in f["units"]:
+            pts = " ".join(f"{a},{b}" for a, b in x["poly"])
+            cx = sum(a for a, _ in x["poly"]) / len(x["poly"]); cy = sum(b for _, b in x["poly"]) / len(x["poly"])
+            if x["no"] in av:
+                c = FCOL[x["type"]]
+                polys += f"<polygon points='{pts}' fill='{c}' fill-opacity='.5' stroke='{c}' stroke-width='4'/>"
+                xs = [a for a, _ in x["poly"]]; ys = [b for _, b in x["poly"]]
+                links += (f"<a href='#{anchor(p, av[x['no']])}' style='left:{min(xs) / w * 100:.2f}%;top:{min(ys) / h * 100:.2f}%;"
+                          f"width:{(max(xs) - min(xs)) / w * 100:.2f}%;height:{(max(ys) - min(ys)) / h * 100:.2f}%'></a>")
+            else:
+                polys += f"<polygon points='{pts}' fill='url(#hatch)' fill-opacity='.55' stroke='#a99d8f' stroke-width='2'/>"
+            labels += f"<text x='{cx:.0f}' y='{cy:.0f}' class='{'' if x['no'] in av else 'sold'}'>{x['no']}</text>"
+        svg = (f"<svg viewBox='0 0 {w} {h}'><defs><pattern id='hatch' width='10' height='10' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'>"
+               f"<rect width='10' height='10' fill='#d9d2c8'/><line x1='0' y1='0' x2='0' y2='10' stroke='#b9aea0' stroke-width='4'/></pattern></defs>"
+               f"<image href='{img}' width='{w}' height='{h}'/>{polys}{labels}</svg>")
+        here = [x for x in f["units"] if x["no"] in av]
+        types = [t for t in FCOL if any(x["type"] == t for x in f["units"])]
+        tl = "".join(f"<div><span><i style='background:{FCOL[t]}'></i>{t}</span><span>{('<b>' + str(sum(x['type'] == t for x in here)) + ' available</b> · ') if any(x['type'] == t for x in here) else ''}"
+                     f"{sum(x['type'] == t for x in f['units'])}</span></div>" for t in types)
+        rows = "".join(f"<tr><td><a class=ulink href='#{anchor(p, av[x['no']])}'>{x['no']}</a></td><td>{e(x['type'])}</td><td class=r>{x['total']:,}</td>"
+                       f"<td class='r b'>AED {aed(av[x['no']]['price'] * (1 - d))}</td></tr>" for x in sorted(here, key=lambda x: av[x["no"]]["price"]))
+        lo = f" · from AED {aed(min(av[x['no']]['price'] for x in here) * (1 - d))}" if here else ""
+        out.append(f"""<section class=floorpage id="f113-{f['id']}">
+  <div class=fhead><div><div class=eb>{e(p['name'])} · Floor by floor</div><h2>{e(f['name'])}</h2></div><div class=fnav>{nav(f['id'])}</div></div>
+  <div class=fbody><div class=fplan>{svg}<div class=flinks>{links}</div></div>
+    <div class=fside><div class=fsum><b>{len(f['units'])}</b> units · <b class=ok>{len(here)}</b> available{lo}</div>
+      <div class=ftl>{tl}</div>
+      {f"<table class=ftab><tr><th>Unit</th><th>Type</th><th class=r>Sq ft</th><th class=r>Offer −{round(d * 100)}%</th></tr>{rows}</table><p class=fhint>Tap a coloured unit or its number for the payment schedule and floor plan.</p>" if here else "<p class=fhint>All units on this floor are sold.</p>"}
+      <div class=fleg><span><i style='background:#e3a12f;opacity:.7'></i>Available (colour = type)</span><span><i class=hz></i>Sold</span></div></div></div>
+</section>""")
+    return "".join(out)
 
 
 def detail(p, u):
@@ -449,6 +504,27 @@ a.ulink{{display:inline-block;min-width:44px;text-align:center;background:var(--
 .imanlist th{{background:#f0e4cf;text-align:left;padding:4px 5px;font-size:7.5pt}}
 .imanlist td{{padding:2px 5px;border-bottom:1px solid var(--ln);font-variant-numeric:tabular-nums}}
 .imanlist tr{{break-inside:avoid}}
+.floorpage{{break-before:page;padding:8mm 12mm 0;height:199mm;display:flex;flex-direction:column;gap:5mm}}
+.fhead{{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm}} .fhead h2{{font-size:24pt;margin-top:2px}}
+.fnav{{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}}
+.fchip{{text-decoration:none;border:1px solid var(--ln);border-radius:99px;padding:3px 9px;font-weight:800;font-size:8.5pt;display:inline-flex;gap:4px;align-items:center}}
+.fchip i{{font-style:normal;background:#efe6d8;border-radius:99px;padding:0 5px;font-size:7pt}}
+.fchip.on{{background:var(--g);color:#f6f1e9;border-color:var(--g)}} .fchip.on i{{background:var(--c);color:#fff}} .fchip.none{{opacity:.5}}
+.fbody{{flex:1;display:grid;grid-template-columns:200mm 1fr;gap:7mm;min-height:0}}
+.fplan{{position:relative;border:1px solid var(--ln);border-radius:12px;overflow:hidden;background:#fff;align-self:start}}
+.fplan svg{{display:block;width:100%;height:auto}}
+.fplan text{{font:800 22px Figtree,sans-serif;fill:#2a1f17;paint-order:stroke;stroke:#fff;stroke-width:5px;text-anchor:middle;dominant-baseline:middle}}
+.fplan text.sold{{fill:#8a7f73;font-weight:600}}
+.flinks{{position:absolute;inset:0}} .flinks a{{position:absolute;display:block}}
+.fside{{display:flex;flex-direction:column;gap:4mm}}
+.fsum{{font-size:10pt;color:var(--mu)}} .fsum b{{color:var(--g)}} .fsum b.ok{{color:#2f7a4a}}
+.ftl div{{display:flex;justify-content:space-between;border-bottom:1px solid var(--ln);padding:3px 0;font-size:8.5pt}}
+.ftl i,.fleg i{{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}} .ftl b{{color:#2f7a4a}}
+.ftab{{width:100%;border-collapse:collapse;font-size:8.5pt}} .ftab th{{text-align:left;font-size:6.5pt;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding:3px 4px;border-bottom:1px solid var(--ln)}}
+.ftab td{{padding:4px;border-bottom:1px solid var(--ln)}} .ftab .r{{text-align:right}} .ftab .b{{font-weight:800}}
+.fhint{{font-size:7.5pt;color:var(--mu);margin:0}}
+.fleg{{display:flex;gap:10px;font-size:7.5pt;color:var(--mu);margin-top:auto}} .fleg i{{border-radius:2px}}
+.fleg i.hz{{background:repeating-linear-gradient(45deg,#d9d2c8 0 2px,#b9aea0 2px 4px)}}
 .unitpage{{break-before:page;display:grid;grid-template-columns:100mm 1fr;gap:10mm;padding:9mm 12mm 0;height:199mm}}
 .ucol h1{{font-size:30pt;margin-top:3px}} .utype{{font-size:12pt;font-weight:700;margin-top:3px}}
 a.back{{display:inline-block;font-size:8.5pt;font-weight:800;color:var(--g);border:1.5px solid var(--g);border-radius:99px;padding:3px 12px;text-decoration:none}}
@@ -525,7 +601,7 @@ def main(date):
             "instalments are calculated on the offer price. Commission shown is an estimate on the price paid. "
             "Final price, availability and offer terms are subject to confirmation at booking. Excludes DLD and registration fees. "
             "The original IMAN inventory lists are attached at the end of this file.")
-    sections = "".join(section(p, us) for p, us in parts)
+    sections = "".join(section(p, us) + floors(p, us) for p, us in parts)
     details = "".join(detail(p, u) for p, us in parts for u in sorted(us, key=lambda u: u["price"]))
     page = (f"<!doctype html><html><head><meta charset=utf-8><style>{CSS}</style></head><body>"
             f"{cover(f'{dt.day} {dt:%B %Y}', parts)}{overview(parts)}{sections}<p class=note>{e(note)}{' <a href=#lists>Go to the lists.</a>' if typed else ''}</p>{details}{''.join(typed).replace('<section class=imanlist>', '<section class=imanlist id=lists>', 1)}</body></html>")
@@ -546,6 +622,7 @@ def main(date):
     toc = [[1, "Cover", 1], [1, "Offers at a glance", names["overview"]["page"] + 1]]
     for p, us in parts:
         toc.append([1, p["name"], names[f"p-{key(p)}"]["page"] + 1])
+        toc += [[2, f"Floor {k[5:]}", v["page"] + 1] for k, v in names.items() if p["plans"] == "113-residences" and k.startswith("f113-")]
         toc += [[2, f"Unit {u['no']} · {short(u)}", names[anchor(p, u)]["page"] + 1] for u in sorted(us, key=lambda u: u["price"])]
     toc.append([1, "Original IMAN lists", (names["lists"]["page"] + 1) if typed else made + 1])
     for src, gone in sources:
