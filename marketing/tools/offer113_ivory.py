@@ -55,7 +55,7 @@ body = f"""<div class=hero><img src="file://{IMG}" alt=""><div class=pill>NEW OF
   <div class=row><div><b><small>AED</small>25K</b><span>2 Bedrooms</span></div><div><b><small>AED</small>35K</b><span>3 Bedrooms</span></div><div><b><small>AED</small>50K</b><span>4 Bedrooms</span></div></div></div>
  <div class=from><div class=k>PRICES FROM · AFTER 6% DISCOUNT</div><div class=fr>
   <div><span>2 Bedrooms</span><b>AED 2.60M</b></div><div><span>3 Bedrooms</span><b>AED 3.58M</b></div><div><span>4 BR Duplex</span><b>AED 5.12M</b></div></div></div>
- <div class=line><span>Only <b>14 units</b> left</span><span>Handover <b>Q2 2029</b></span></div>
+ <div class=line><span>Only <b>13 units</b> left</span><span>Handover <b>Q2 2029</b></span></div>
  <div class=agent><img src="file://{SAM}" alt=""><div><div class=n>Sam Jabr</div><div class=r>Senior Sales Manager · IMAN Developers</div></div>
   <div class=p><small>CALL / WHATSAPP</small><b>+971 50 175 2771</b></div></div>
 </div>"""

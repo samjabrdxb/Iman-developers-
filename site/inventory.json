@@ -1,5 +1,5 @@
 {
- "inventoryDate": "2026-12-01",
+ "inventoryDate": "2026-12-04",
  "plans": {
   "unspecified": {
    "label": "Payment plan on request",
@@ -189,21 +189,6 @@
      "plan": "113",
      "planImg": "assets/plans/113-residences-209.webp",
      "planSrc": "https://drive.google.com/file/d/1M4qKp7eOjtMVceUKXYRjTuWcjheJuPWb/view?usp=drivesdk",
-     "status": "Available"
-    },
-    {
-     "no": "310",
-     "floor": "3rd Floor",
-     "cat": "Apartment",
-     "type": "Two Bedroom",
-     "view": "Community View",
-     "suite": 909.0,
-     "balcony": 217.0,
-     "area": 1126.0,
-     "op": 2793579.0,
-     "plan": "113",
-     "planImg": "assets/plans/113-residences-310.webp",
-     "planSrc": "https://drive.google.com/file/d/1nEKauOIoVFxJHwGUNO61ZDawseUEZ5vf/view?usp=drivesdk",
      "status": "Available"
     },
     {
