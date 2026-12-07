@@ -1,0 +1,99 @@
+{
+ "size": [
+  1400,
+  1233
+ ],
+ "polys": {
+  "RETAIL-1": [
+   [
+    986,
+    401
+   ],
+   [
+    986,
+    1065
+   ],
+   [
+    1193,
+    1068
+   ],
+   [
+    1196,
+    433
+   ]
+  ],
+  "RETAIL-2": [
+   [
+    818,
+    353
+   ],
+   [
+    818,
+    1065
+   ],
+   [
+    985,
+    1068
+   ],
+   [
+    985,
+    380
+   ]
+  ],
+  "RETAIL-3": [
+   [
+    656,
+    349
+   ],
+   [
+    656,
+    1065
+   ],
+   [
+    818,
+    1068
+   ],
+   [
+    818,
+    375
+   ]
+  ],
+  "RETAIL-4": [
+   [
+    490,
+    310
+   ],
+   [
+    490,
+    1054
+   ],
+   [
+    656,
+    1056
+   ],
+   [
+    656,
+    338
+   ]
+  ],
+  "RETAIL-5": [
+   [
+    490,
+    324
+   ],
+   [
+    352,
+    292
+   ],
+   [
+    92,
+    1053
+   ],
+   [
+    490,
+    1056
+   ]
+  ]
+ },
+ "source": "Traced from the key plan in IMAN's Sierra retail brochure (each unit page shades its unit; outlines split between neighbours at the middle of the shading's overlap)."
+}
