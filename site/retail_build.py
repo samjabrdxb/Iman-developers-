@@ -7,15 +7,23 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 inv = json.load(open(os.path.join(HERE, "inventory.json")))
 p = next(x for x in inv["projects"] if x["id"] == "sierra-by-iman")
 units = sorted([u for u in p["units"] if u["type"] == "Retail"], key=lambda u: u["op"])
+# Retail units sold since IMAN's first list, shown greyed out like sold units on the 113 floor plans page (area from that list).
+SOLD = [dict(no="RETAIL-1", floor="Ground Floor", view="Roadside View", area=2897.97, planImg="assets/plans/sierra-by-iman-RETAIL-1.webp")]
+num = lambda u: int(u["no"].split("-")[1])
 D, C, COMM = p["discount"], p["cash"], 0.07
 WA = "971501752771"
 e = html.escape
 wa = lambda t: "https://wa.me/" + WA + "?text=" + urllib.parse.quote(t)
 fmt = lambda n: f"{round(n):,}"
-cards = []
+cards = {}
+for u in SOLD:
+    cards[num(u)] = f"""<article class="unit sold"><div class=ut><b class=no>{e(u['no'].replace('RETAIL-', 'Retail '))}</b><span class="tag so">Sold</span></div>
+  <div class=me>{e(u['floor'])} · {fmt(u['area'])} sq ft · {fmt(u['area'] * 0.092903)} m²</div>
+  <div class=sobox>SOLD</div>
+  <div class=ac><a class=pl href="../{e(u['planImg'])}" target=_blank rel=noopener>Floor plan</a></div></article>"""
 for u in units:
     o, c = u["op"] * (1 - D), u["op"] * (1 - C)
-    cards.append(f"""<article class=unit><div class=ut><b class=no>{e(u['no'].replace('RETAIL-', 'Retail '))}</b><span class=tag>{e(u['view'])}</span></div>
+    cards[num(u)] = (f"""<article class=unit><div class=ut><b class=no>{e(u['no'].replace('RETAIL-', 'Retail '))}</b><span class=tag>{e(u['view'])}</span></div>
   <div class=me>{e(u['floor'])} · {fmt(u['area'])} sq ft · {fmt(u['area'] * 0.092903)} m²</div>
   <div class=k>40/60 plan · {round(D * 100)}% off</div><div class=pr>AED {fmt(o)}</div><s>AED {fmt(u['op'])}</s>
   <table class=sch><tr><td>40% · Construction</td><td>AED {fmt(o * .4)}</td></tr><tr><td>60% · On handover</td><td>AED {fmt(o * .6)}</td></tr></table>
@@ -58,6 +66,10 @@ main{{max-width:1100px;margin:0 auto;padding:0 16px 30px}}
 .com{{font-size:13px;color:var(--ok);margin-top:4px}}
 .ac{{display:flex;gap:6px;margin-top:10px}} .ac a{{flex:1;text-align:center;border-radius:99px;padding:7px;font-weight:700;font-size:13px;text-decoration:none;white-space:nowrap}}
 .pl{{border:1px solid var(--line);color:inherit}} .wa{{background:var(--bronze);color:#fff}}
+.unit.sold{{background:repeating-linear-gradient(45deg,#e6ddd0 0 6px,#d6cbbb 6px 9px);color:#8a7f73;border-color:#cfc3b2}}
+.unit.sold .no{{color:#8a7f73}} .tag.so{{background:#2a1f17;color:#f6f1e9}}
+.sobox{{flex:1;display:flex;align-items:center;justify-content:center;font-family:Marcellus,serif;font-size:34px;letter-spacing:.2em;color:#8a7f73;min-height:120px}}
+.unit.sold .pl{{background:#fff;color:#2a1f17}}
 .foot{{color:var(--muted);font-size:12.5px;margin-top:16px}} .foot b{{color:var(--ink)}}
 @media (max-width:600px){{.hero{{grid-template-columns:1fr}}.tiles{{grid-template-columns:repeat(2,1fr)}}}}
 </style></head><body>
@@ -70,7 +82,7 @@ main{{max-width:1100px;margin:0 auto;padding:0 16px 30px}}
  <div class=tiles><div class="tile hot"><b>7%</b><span>Commission</span></div><div class=tile><b>{round(D * 100)}%</b><span>Off on 40/60</span></div>
   <div class=tile><b>40/60</b><span>Payment plan</span></div><div class=tile><b>{round(C * 100)}%</b><span>Off full cash</span></div></div>
  <span class=extra>Extra discount <b>subject to approval</b></span><a class=map href="{e(p['mapUrl'])}" target=_blank rel=noopener>Location ↗</a></div></section>
-<div class=units>{''.join(cards)}</div>
+<div class=units>{''.join(cards[k] for k in sorted(cards))}</div>
 <p class=foot>Prices in AED from IMAN's latest Sierra retail list. Prices, availability and offers are confirmed at booking; DLD and registration fees are extra.<br>
 <b>Sam Jabr</b> · Senior Sales Manager · IMAN Developers · <a href="https://wa.me/{WA}">WhatsApp +971 50 175 2771</a></p></main>
 </body></html>
