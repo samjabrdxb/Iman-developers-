@@ -10,6 +10,7 @@ Sam Jabr's IMAN Developers portfolio page: projects, prices and available units,
 - `site/img/`, `site/assets/`: photos, project images and floor plans.
 
 - `site/finder.tpl.html`, `site/finder_build.py`: the unit finder for brokers (budget, location, payment plan), published as its own artifact: https://claude.ai/artifact/Eg5NZJCZRwriTRGYLCwTb7. Run `python3 site/finder_build.py` after updating the inventory and publish `site/finder.html` with its images.
+- `site/retail_build.py`: page for the Sierra retail units: https://samjabrdxb.github.io/Iman-developers-/sam-jabr-retail/
 - `site/more_build.py`: page for the last units at 15 Cascade and One Sky Park: https://samjabrdxb.github.io/Iman-developers-/sam-jabr-15cc-osp/
 - The partner PDF also has a floor-by-floor page for each 113 floor (same drawings and colours as the floor plans page, from `site/fp113.json`; tap a coloured unit for its unit page).
 - `site/fp113.tpl.html`, `site/fp113_build.py`: the 113 Residences floor plans page (every floor drawn, units coloured by type, sold units hatched, tap a unit for its plan and prices). Floor drawings and unit plans are in `site/assets/fp113/`, made once by `site/fp113_assets.py` from IMAN's brochure PDFs. Run `python3 site/fp113_build.py` after updating the inventory and publish `site/fp113.html` with its images: https://claude.ai/artifact/KU6Q5Wyz8Cp9gsmMk1ed4n
@@ -65,7 +66,7 @@ When Sam asks to update all links and the availability:
 1. `git fetch origin main` and start from the latest `main`.
 2. Put any new IMAN lists in `availability/YYYY-MM-DD/`. If none came, copy the newest day's lists (113 RESIDENCES `.json` and `.pdf`, SIERRA RETAIL `.pdf`) into today's folder with today's date in the file names.
 3. Update `site/inventory.json` (units and `inventoryDate`), `availability/sold.txt` and the offers if they changed.
-4. Run `python3 site/build.py`, `python3 site/finder_build.py`, `python3 site/fp113_build.py`, `python3 site/more_build.py`, `python3 site/landing_build.py` (when prices change) and `python3 availability/tools/make_offers_pdf.py YYYY-MM-DD`.
+4. Run `python3 site/build.py`, `python3 site/finder_build.py`, `python3 site/fp113_build.py`, `python3 site/more_build.py`, `python3 site/retail_build.py`, `python3 site/landing_build.py` (when prices change) and `python3 availability/tools/make_offers_pdf.py YYYY-MM-DD`.
 5. Publish the three artifacts to their existing links:
    - Portfolio `site/sam-jabr.html`: https://claude.ai/artifact/L3BLfuLHr1aSWo6WKdnBmU
    - Unit finder `site/finder.html`: https://claude.ai/artifact/Eg5NZJCZRwriTRGYLCwTb7
