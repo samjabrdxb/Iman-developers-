@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>IMAN Units · Sam Jabr</title>
+<meta name="description" content="Every IMAN unit available today, with prices, payment plans, floor plans and your commission. Send any unit to your client in one tap. Sam Jabr, Senior Sales Manager, IMAN Developers.">
+<meta property="og:title" content="IMAN units available today · Sam Jabr">
+<meta property="og:description" content="Search, send to your client in one tap, see your commission. Updated daily.">
+<meta name="theme-color" content="#2a1f17">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<style>
+/* One link for brokers: what's new, search by unit / budget / bedrooms, unit cards with price, payments, commission
+   and bonus, one-tap "send to client" (a clean client page with the broker's own name and number), "hold with Sam". */
+:root{--ink:#2a1f17;--bronze:#a8763e;--bronze2:#c4955a;--gold:#d9b27c;--bg:#f6f1e9;--surface:#fff;--line:#e3d6c2;--muted:#8a7560;--chip:#efe6d8;--ok:#2f7a4a;--okbg:#e3f2e8;--red:#a33b2b;--shade:rgba(20,14,10,.62);
+  --fd:"Marcellus","IBM Plex Sans Arabic",Georgia,serif;--fb:"Figtree","IBM Plex Sans Arabic",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#17120e;--surface:#211a14;--line:#3a2e24;--muted:#b7a48f;--chip:#2c231b;--ink:#f3ebdf;--ok:#7fcf9b;--okbg:#1d3326;color-scheme:dark}}
+[dir=rtl]{--fd:"IBM Plex Sans Arabic",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--fb);padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:var(--fd);font-weight:400;margin:0;line-height:1.1}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
+.num{font-variant-numeric:tabular-nums}
+.wrap{max-width:860px;margin:0 auto;padding-inline:14px}
+[hidden]{display:none!important}
+
+.top{background:#2a1f17;color:#f6f1e9;padding-block:12px 26px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.logo{font-family:"Marcellus",serif;color:var(--gold);letter-spacing:.38em;font-size:17px;line-height:1}
+.logo small{display:block;font-size:7.5px;letter-spacing:.6em;margin-top:4px}
+.tb{display:flex;gap:6px}
+.tb button{background:transparent;border:1px solid #6b5848;color:#f6f1e9;border-radius:99px;padding:4px 12px;font-size:13px;font-weight:700}
+.me{display:flex;align-items:center;gap:12px;margin-top:14px}
+.me img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 12%;border:2px solid var(--gold);flex:none}
+.me h1{font-size:24px}
+.me p{margin:2px 0 0;color:#bfae98;font-size:13px}
+.me a{color:#f6f1e9;font-weight:800;text-decoration:none}
+
+.news{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-top:-16px;position:relative;padding:10px 14px;display:grid;gap:4px}
+.news .k{font-size:11px;letter-spacing:.14em;font-weight:800;color:var(--bronze)}
+.news div{font-size:14px}
+.news b.s{color:var(--red)} .news b.n{color:var(--ok)}
+
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding-block:10px 8px}
+.sbox{display:flex;align-items:center;gap:8px;background:var(--surface);border:1.5px solid var(--line);border-radius:14px;padding-inline:12px}
+.sbox:focus-within{border-color:var(--bronze)}
+.sbox svg{width:20px;height:20px;color:var(--muted);flex:none}
+.sbox input{flex:1;min-width:0;border:0;background:transparent;font-size:17px;font-weight:600;padding:12px 0;outline:none}
+.sbox button{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:13px}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1.5px solid var(--line);background:var(--surface);border-radius:99px;padding:6px 12px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip i{font-style:normal;font-weight:800;font-size:11.5px;background:var(--chip);color:var(--ink);border-radius:99px;padding:0 6px;margin-inline-start:5px}
+.chip[aria-pressed=true] i{background:var(--bronze2);color:#fff}
+.count{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-top:8px;font-size:13px;color:var(--muted)}
+.count b{color:var(--ink);font-size:16px}
+.count button{border:0;background:transparent;color:var(--bronze);font-weight:800}
+
+.group{margin-top:14px}
+.gh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.gh h2{font-size:22px}
+.gh .sub{font-size:12.5px;color:var(--muted)}
+.gh a{font-size:12.5px;font-weight:800;color:var(--bronze);text-decoration:none;white-space:nowrap}
+.offer{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+.offer span{font-size:12px;font-weight:800;background:var(--chip);border-radius:99px;padding:3px 9px}
+.offer span.hot{background:var(--bronze);color:#fff}
+.offer span.old{background:#f3e2c7;color:#7a5520}
+.list{display:grid;gap:10px}
+.unit{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:8px}
+.r1{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.r1>div{min-width:0}
+.no{font-family:"Marcellus",serif;font-size:26px;line-height:1}
+.ty{font-weight:800;margin-top:3px}
+.mt{color:var(--muted);font-size:13px}
+.pr{text-align:end;flex:none}
+.pr .k{font-size:11px;color:var(--muted);font-weight:700}
+.pr .v{font-family:"Marcellus",serif;font-size:22px;line-height:1.1;white-space:nowrap}
+.pr s{font-size:12px;color:var(--muted)}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{font-size:12.5px;font-weight:800;border-radius:99px;padding:3px 10px;background:var(--chip)}
+.pill.c{background:var(--okbg);color:var(--ok)}
+.pill.b{background:#2a1f17;color:var(--gold)}
+.pill.k{background:var(--bronze);color:#fff}
+details{border-top:1px solid var(--line);padding-top:6px}
+summary{cursor:pointer;font-size:13.5px;font-weight:800;color:var(--bronze);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:" +"} details[open] summary::after{content:" −"}
+.sch{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:6px}
+.sch td{padding:4px 0;border-top:1px solid var(--line)}
+.sch td:last-child{text-align:end;font-weight:800;white-space:nowrap}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.acts button,.acts a{border:1.5px solid var(--line);background:var(--surface);border-radius:12px;padding:9px 8px;font-weight:800;font-size:13.5px;text-align:center;text-decoration:none;color:inherit;display:flex;align-items:center;justify-content:center;gap:6px}
+.acts .send{background:#25d366;border-color:#25d366;color:#0b2e17;grid-column:1/-1;font-size:15px;padding:11px}
+.acts .hold{background:var(--bronze);border-color:var(--bronze);color:#fff}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:18px;text-align:center;color:var(--muted)}
+
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:18px}
+.tools a{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:inherit;font-weight:800;font-size:14px;display:grid;gap:2px}
+.tools a small{color:var(--muted);font-weight:500;font-size:12px}
+.foot{color:var(--muted);font-size:12px;padding-block:16px 30px}
+.foot b{color:var(--ink)}
+
+dialog{border:0;border-radius:18px;padding:0;width:min(560px,94vw);max-height:90vh;background:var(--surface);color:var(--ink)}
+dialog::backdrop{background:var(--shade)}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);gap:10px}
+.dh h3{font-size:22px}
+.dh button{border:0;background:var(--chip);border-radius:99px;width:34px;height:34px;font-size:20px;flex:none}
+.db{padding:14px 16px;overflow:auto;max-height:calc(90vh - 60px);display:grid;gap:10px}
+.db img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+.db label{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--muted)}
+.db input{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);font-size:16px}
+.db .go{background:var(--bronze);color:#fff;border:0;border-radius:12px;padding:12px;font-weight:800}
+.db .note{font-size:12.5px;color:var(--muted)}
+.toast{position:fixed;inset-inline:0;bottom:calc(18px + env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:90vw;background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:99px;font-weight:700;z-index:20}
+
+/* client page: one unit, no commission, the broker's own name and number */
+.cl .hero{border-radius:14px;overflow:hidden;margin-top:14px;aspect-ratio:16/9;background:var(--chip)}
+.cl .hero img{width:100%;height:100%;object-fit:cover;display:block}
+.cl .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:12px;display:grid;gap:8px}
+.cl .eb{font-size:11.5px;letter-spacing:.14em;font-weight:800;color:var(--bronze);text-transform:uppercase}
+.cl h1{font-size:30px}
+.cl .big{font-family:"Marcellus",serif;font-size:32px;line-height:1.1}
+.cl .facts{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}
+.cl .facts span{display:block;font-size:11px;letter-spacing:.1em;color:var(--muted);font-weight:800}
+.cl .facts b{font-weight:700}
+.cl .adv{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#2a1f17;color:#f6f1e9;border-radius:14px;padding:12px 14px;margin-top:12px}
+.cl .adv small{display:block;color:var(--gold);font-weight:800;font-size:11px;letter-spacing:.12em}
+.cl .adv b{font-size:17px}
+.cl .adv a{background:#25d366;color:#0b2e17;border-radius:99px;padding:10px 14px;font-weight:800;text-decoration:none;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dlg"><div class="dh"><h3 id="dt"></h3><button type="button" id="dx" aria-label="Close">×</button></div><div class="db" id="dbody"></div></dialog>
+<div class="toast" id="toast" hidden></div>
+<script>
+const D={"date":"2026-12-17","base":"../","projects":[{"id":"113-residences","short":"113","name":"113 Residences","area":"Al Sufouh Gardens","handover":"Q2 2029","image":"img/113-residences.jpg","offer":["7% commission","6% off on 40/60","16% off full cash","Bonus up to AED 50K"],"page":"../sam-jabr-113/","pageLabel":"Floor plans","old":false,"listDate":"2026-11-30"},{"id":"sierra-by-iman","short":"Retail","name":"Sierra Retail","area":"Motor City","handover":null,"image":"assets/sierra-by-iman-main.webp","offer":["7% commission","6% off on 40/60","20% off full cash","Extra discount on approval"],"page":"../sam-jabr-retail/","pageLabel":"Ground floor plan","old":false,"listDate":"2026-10-20"},{"id":"15-cascade","short":"15 Cascade","name":"15 Cascade","area":"Motor City","handover":"Q4 2028","image":"assets/15-cascade-main.webp","offer":[],"page":null,"pageLabel":null,"old":true,"listDate":"2026-09-30"},{"id":"one-sky-park","short":"One Sky Park","name":"One Sky Park","area":"JVC","handover":"Q1 2028","image":"assets/one-sky-park-main.webp","offer":[],"page":null,"pageLabel":null,"old":true,"listDate":"2026-09-30"},{"id":"one-park-square","short":"One Park Square","name":"One Park Square","area":"JVC","handover":"Q2 2028","image":"assets/one-park-square-main.webp","offer":[],"page":null,"pageLabel":null,"old":true,"listDate":"2026-09-30"}],"units":[{"pid":"113-residences","no":"G01","t":"2 BR + Study","beds":"2","floor":"Ground Floor","view":"Community View","area":1369.0,"op":3012409.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/G01.webp","floorLink":"../sam-jabr-113/#/floor/G"},{"pid":"113-residences","no":"102","t":"3 BR + Maid","beds":"3","floor":"1st Floor","view":"Pool/Park View","area":1690.0,"op":3803562.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":35000,"comm":0.07,"img":"assets/fp113/102.webp","floorLink":"../sam-jabr-113/#/floor/1"},{"pid":"113-residences","no":"105","t":"2 BR","beds":"2","floor":"1st Floor","view":"Community View","area":1136.0,"op":2761321.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/105.webp","floorLink":"../sam-jabr-113/#/floor/1"},{"pid":"113-residences","no":"106","t":"4 BR Duplex + Pool","beds":"4","floor":"1st Floor","view":"Community View","area":2532.0,"op":5443094.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":50000,"comm":0.07,"img":"assets/fp113/106.webp","floorLink":"../sam-jabr-113/#/floor/1"},{"pid":"113-residences","no":"107","t":"2 BR + Maid","beds":"2","floor":"1st Floor","view":"Community View","area":1309.0,"op":3181129.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/107.webp","floorLink":"../sam-jabr-113/#/floor/1"},{"pid":"113-residences","no":"110","t":"2 BR + Study","beds":"2","floor":"1st Floor","view":"Pool View","area":1188.0,"op":3028609.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/110.webp","floorLink":"../sam-jabr-113/#/floor/1"},{"pid":"113-residences","no":"205","t":"2 BR","beds":"2","floor":"2nd Floor","view":"Community View","area":1283.0,"op":3015945.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/205.webp","floorLink":"../sam-jabr-113/#/floor/2"},{"pid":"113-residences","no":"209","t":"3 BR + Study","beds":"3","floor":"2nd Floor","view":"Pool/Community View","area":2059.0,"op":4323508.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":35000,"comm":0.07,"img":"assets/fp113/209.webp","floorLink":"../sam-jabr-113/#/floor/2"},{"pid":"113-residences","no":"312","t":"2 BR + Study","beds":"2","floor":"3rd Floor","view":"Pool View","area":1209.0,"op":3178827.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/312.webp","floorLink":"../sam-jabr-113/#/floor/3"},{"pid":"113-residences","no":"606","t":"2 BR","beds":"2","floor":"6th Floor","view":"Community View","area":1148.0,"op":2915300.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/606.webp","floorLink":"../sam-jabr-113/#/floor/6"},{"pid":"113-residences","no":"709","t":"3 BR + Study","beds":"3","floor":"7th Floor","view":"Pool/Community View","area":2010.0,"op":4362515.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":35000,"comm":0.07,"img":"assets/fp113/709.webp","floorLink":"../sam-jabr-113/#/floor/7"},{"pid":"113-residences","no":"809","t":"2 BR","beds":"2","floor":"8th Floor","view":"Community View","area":1126.0,"op":2917488.0,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":25000,"comm":0.07,"img":"assets/fp113/809.webp","floorLink":"../sam-jabr-113/#/floor/8"},{"pid":"113-residences","no":"802","t":"3 BR + Maid","beds":"3","floor":"8th Floor","view":"Pool/Park View","area":1662.0,"op":3972569.68,"disc":0.06,"cash":0.16,"planName":"40/60","sched":[[20,"Within 30 days of booking","خلال 30 يوم من الحجز"],[10,"Within 90 days of booking","خلال 90 يوم من الحجز"],[10,"At 40% construction","عند إنجاز 40% من البناء"],[60,"On handover","عند التسليم"]],"bonus":35000,"comm":0.07,"img":"assets/fp113/802.webp","floorLink":"../sam-jabr-113/#/floor/8"},{"pid":"sierra-by-iman","no":"RETAIL-2","t":"Retail","beds":"retail","floor":"Ground Floor","view":"Roadside View","area":2873.96,"op":7919913.0,"disc":0.06,"cash":0.2,"planName":"40/60","sched":[[40,"During construction","خلال البناء"],[60,"On handover","عند التسليم"]],"bonus":0,"comm":0.07,"img":"assets/plans/sierra-by-iman-RETAIL-2.webp","floorLink":"../sam-jabr-retail/"},{"pid":"sierra-by-iman","no":"RETAIL-3","t":"Retail","beds":"retail","floor":"Ground Floor","view":"Roadside View","area":2987.42,"op":8261387.0,"disc":0.06,"cash":0.2,"planName":"40/60","sched":[[40,"During construction","خلال البناء"],[60,"On handover","عند التسليم"]],"bonus":0,"comm":0.07,"img":"assets/plans/sierra-by-iman-RETAIL-3.webp","floorLink":"../sam-jabr-retail/"},{"pid":"sierra-by-iman","no":"RETAIL-4","t":"Retail","beds":"retail","floor":"Ground Floor","view":"Roadside View","area":3075.46,"op":8484112.0,"disc":0.06,"cash":0.2,"planName":"40/60","sched":[[40,"During construction","خلال البناء"],[60,"On handover","عند التسليم"]],"bonus":0,"comm":0.07,"img":"assets/plans/sierra-by-iman-RETAIL-4.webp","floorLink":"../sam-jabr-retail/"},{"pid":"sierra-by-iman","no":"RETAIL-5","t":"Retail","beds":"retail","floor":"Ground Floor","view":"Roadside View","area":3933.35,"op":10079595.0,"disc":0.06,"cash":0.2,"planName":"40/60","sched":[[40,"During construction","خلال البناء"],[60,"On handover","عند التسليم"]],"bonus":0,"comm":0.07,"img":"assets/plans/sierra-by-iman-RETAIL-5.webp","floorLink":"../sam-jabr-retail/"},{"pid":"15-cascade","no":"315","t":"Studio","beds":"studio","floor":"","view":"Community View","area":422.81,"op":879861.81,"disc":0,"cash":null,"planName":"Full cash","sched":[[100,"On booking","عند الحجز"]],"bonus":0,"comm":null,"img":"assets/plans/15-cascade-315.webp","floorLink":null},{"pid":"15-cascade","no":"421","t":"Studio","beds":"studio","floor":"","view":"Community View","area":425.71,"op":907434.5,"disc":0,"cash":null,"planName":"60/40","sched":[[60,"Now","الآن"],[40,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/15-cascade-421.webp","floorLink":null},{"pid":"15-cascade","no":"433","t":"Studio","beds":"studio","floor":"","view":"Community View","area":436.48,"op":908309.48,"disc":0,"cash":null,"planName":"60/40","sched":[[60,"Now","الآن"],[40,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/15-cascade-433.webp","floorLink":null},{"pid":"15-cascade","no":"431","t":"1 BR + Study","beds":"1","floor":"","view":"Community View","area":841.41,"op":1553420.14,"disc":0,"cash":null,"planName":"60/40","sched":[[60,"Now","الآن"],[40,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/15-cascade-431.webp","floorLink":null},{"pid":"one-sky-park","no":"A303","t":"1 BR","beds":"1","floor":"","view":"Marina Skyline","area":907.94,"op":1375000.0,"disc":0,"cash":null,"planName":"60/40","sched":[[60,"Now","الآن"],[40,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-sky-park-A303.webp","floorLink":null},{"pid":"one-sky-park","no":"A305","t":"1 BR","beds":"1","floor":"","view":"Marina Skyline","area":903.31,"op":1435965.48,"disc":0,"cash":null,"planName":"60/40","sched":[[60,"Now","الآن"],[40,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-sky-park-A305.webp","floorLink":null},{"pid":"one-sky-park","no":"A101","t":"1 BR","beds":"1","floor":"","view":"Pool View","area":949.92,"op":1468685.23,"disc":0,"cash":null,"planName":"Full cash","sched":[[100,"On booking","عند الحجز"]],"bonus":0,"comm":null,"img":"assets/plans/one-sky-park-A101.webp","floorLink":null},{"pid":"one-park-square","no":"403","t":"Studio","beds":"studio","floor":"4th Floor","view":"Park View","area":427.11,"op":750000.0,"disc":0,"cash":null,"planName":"50/50","sched":[[50,"Before handover","قبل التسليم"],[50,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-park-square-403.webp","floorLink":null},{"pid":"one-park-square","no":"504","t":"Studio","beds":"studio","floor":"5th Floor","view":"Park View","area":427.11,"op":750000.0,"disc":0,"cash":null,"planName":"50/50","sched":[[50,"Before handover","قبل التسليم"],[50,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-park-square-504.webp","floorLink":null},{"pid":"one-park-square","no":"406","t":"1 BR","beds":"1","floor":"4th Floor","view":"Community/Partial Park View","area":789.41,"op":1233663.36,"disc":0,"cash":null,"planName":"50/50","sched":[[50,"Before handover","قبل التسليم"],[50,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-park-square-406.webp","floorLink":null},{"pid":"one-park-square","no":"502","t":"2 BR","beds":"2","floor":"5th Floor","view":"Park View","area":1216.52,"op":1850000.0,"disc":0,"cash":null,"planName":"50/50","sched":[[50,"Before handover","قبل التسليم"],[50,"On handover","عند التسليم"]],"bonus":0,"comm":null,"img":"assets/plans/one-park-square-502.webp","floorLink":null}],"news":[{"date":"2026-12-04","kind":"sold","text":"113 · 310"},{"date":"2026-11-30","kind":"sold","text":"113 · 206, 409, 410, G04"},{"date":"2026-11-30","kind":"new","text":"113 · 205, 606, 709"}],"links":{"fp113":"../sam-jabr-113/","retail":"../sam-jabr-retail/","mkt":"https://drive.google.com/drive/folders/1LbabUTGbian6qUDhNoAPbbHC9Aelw4uq"}};
+const SAM="971501752771";
+const T={
+ en:{dir:"ltr",other:"عربي",sub:"Senior Sales Manager · IMAN Developers",news:"WHAT'S NEW",sold:"Sold",added:"New",upd:d=>"Updated "+d,
+  ph:"Unit no., budget (2.5M) or bedrooms",clear:"Clear",all:"All",n:k=>k===1?"1 unit":k+" units",reset:"Show all",
+  beds:{studio:"Studio","1":"1 BR","2":"2 BR","3":"3 BR","4":"4 BR",retail:"Retail"},upTo:v=>"Up to "+v,
+  from:"from",plan:p=>p+" · "+"price",cash:"Full cash",comm:v=>"Your 7%: AED "+v,bonus:v=>"Bonus AED "+v,
+  sched:"Payment schedule",send:"Send to client",hold:"Hold with Sam",fp:"Floor plan",floor:"On the floor",
+  copy:"Copy text",copied:"Copied. Paste it to your client.",none:"No unit matches. Try another budget or clear the search.",
+  old:d=>"List of "+d+" · confirm with Sam",tools:"Tools",
+  t113:["113 floor plans","Every floor, live"],tret:["Sierra retail","Ground floor plan, live"],tpdf:["Partner PDF","Ask Sam for today's file"],tmkt:["Marketing","Brochures, renders, videos"],
+  me:"Your name & number",meNote:"Your name and number go on the client page instead of Sam's, so your client calls you. Saved on this phone only.",
+  meName:"Your name",mePhone:"Your WhatsApp number",save:"Save and send",
+  clMsg:(u,link)=>`${u.pname} by IMAN · ${u.area}\nUnit ${u.no} · ${u.tl} · ${u.fa} sq ft\n${u.plan} price: AED ${u.pf}${u.cash?`\nFull cash: AED ${u.cf}`:""}${u.ho?`\nHandover ${u.ho}`:""}\n\nPlan, payments and details:\n${link}`,
+  holdMsg:(u,b)=>`Hi Sam, please hold unit ${u.no} at ${u.pname} for my client.${b?" ("+b+")":""}`,
+  adv:"Your advisor",call:"WhatsApp",facts:{type:"Type",size:"Size",view:"View",floor:"Floor",ho:"Handover",plan:"Payment plan"},
+  pay:"Payments",clFoot:"Prices from IMAN's latest list. Prices and availability are confirmed at booking; DLD and registration fees are extra.",
+  disc:p=>p+"% off",listp:"List price",foot:"Prices from IMAN's latest lists. Confirm availability with Sam before booking; DLD and registration fees are extra."},
+ ar:{dir:"rtl",other:"English",sub:"مدير مبيعات أول · إيمان للتطوير العقاري",news:"الجديد",sold:"انباع",added:"جديد",upd:d=>"آخر تحديث "+d,
+  ph:"رقم الوحدة، الميزانية (2.5M) أو الغرف",clear:"مسح",all:"الكل",n:k=>k===1?"وحدة":k+" وحدات",reset:"عرض الكل",
+  beds:{studio:"ستوديو","1":"غرفة","2":"غرفتين","3":"3 غرف","4":"4 غرف",retail:"محلات"},upTo:v=>"لحد "+v,
+  from:"من",plan:p=>"سعر "+p,cash:"كاش كامل",comm:v=>"عمولتك 7%: AED "+v,bonus:v=>"بونص AED "+v,
+  sched:"جدول الدفعات",send:"ابعت للعميل",hold:"احجزها مع سام",fp:"المخطط",floor:"على الطابق",
+  copy:"نسخ النص",copied:"انتسخ. الصقه للعميل.",none:"ما في وحدة مناسبة. جرب ميزانية تانية أو امسح البحث.",
+  old:d=>"لستة "+d+" · تأكد مع سام",tools:"أدوات",
+  t113:["مخططات 113","كل الطوابق، مباشر"],tret:["محلات Sierra","مخطط الأرضي، مباشر"],tpdf:["ملف البروكرز PDF","اطلبه من سام"],tmkt:["الماركتينغ","بروشورات، صور، فيديوهات"],
+  me:"اسمك ورقمك",meNote:"اسمك ورقمك بيطلعوا على صفحة العميل بدل سام، فالعميل بيحكي معك إنت. محفوظين على هالتلفون بس.",
+  meName:"اسمك",mePhone:"رقم الواتساب تبعك",save:"احفظ وابعت",
+  clMsg:(u,link)=>`${u.pname} من إيمان · ${u.area}\nوحدة ${u.no} · ${u.tl} · ${u.fa} قدم²\nسعر ${u.plan}: ${u.pf} درهم${u.cash?`\nكاش كامل: ${u.cf} درهم`:""}${u.ho?`\nالتسليم ${u.ho}`:""}\n\nالمخطط والدفعات والتفاصيل:\n${link}`,
+  holdMsg:(u,b)=>`مرحبا سام، احجزلي الوحدة ${u.no} بمشروع ${u.pname} لعميلي.${b?" ("+b+")":""}`,
+  adv:"مستشارك العقاري",call:"واتساب",facts:{type:"النوع",size:"المساحة",view:"الإطلالة",floor:"الطابق",ho:"التسليم",plan:"خطة الدفع"},
+  pay:"الدفعات",clFoot:"الأسعار من آخر لستة إيمان. الأسعار والتوفر بيتأكدوا عند الحجز، ورسوم الأراضي والتسجيل مش محسوبة.",
+  disc:p=>"خصم "+p+"%",listp:"السعر الأصلي",foot:"الأسعار من آخر لستات إيمان. تأكد من التوفر مع سام قبل الحجز، ورسوم الأراضي والتسجيل مش محسوبة."}};
+const TY_AR={"Studio":"ستوديو","1 BR":"غرفة","1 BR + Study":"غرفة + مكتب","2 BR":"غرفتين","2 BR + Study":"غرفتين + مكتب","2 BR + Maid":"غرفتين + خادمة","3 BR + Maid":"3 غرف + خادمة","3 BR + Study":"3 غرف + مكتب","4 BR Duplex + Pool":"دوبلكس 4 غرف + مسبح","Retail":"محل تجاري"};
+const fmt=n=>Math.round(n).toLocaleString("en-US");
+const mill=n=>n>=1e6?(Math.round(n/1e4)/100)+"M":Math.round(n/1e3)+"K";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=s=>document.querySelector(s);
+const P=Object.fromEntries(D.projects.map(p=>[p.id,p]));
+const U=D.units.map(u=>({...u,p:P[u.pid],price:u.op*(1-u.disc),cashp:u.cash?u.op*(1-u.cash):null}));
+const byKey=Object.fromEntries(U.map(u=>[u.pid+"|"+u.no,u]));
+const st={lang:"en",q:"",beds:"all",proj:"all"};
+try{const s=JSON.parse(localStorage.getItem("hub")||"{}");if(s.lang)st.lang=s.lang}catch(e){}
+const L=()=>T[st.lang];
+const save=()=>{try{const s=JSON.parse(localStorage.getItem("hub")||"{}");s.lang=st.lang;localStorage.setItem("hub",JSON.stringify(s))}catch(e){}};
+const broker=()=>{try{return JSON.parse(localStorage.getItem("hub")||"{}").me||null}catch(e){return null}};
+const setBroker=me=>{try{const s=JSON.parse(localStorage.getItem("hub")||"{}");s.me=me;localStorage.setItem("hub",JSON.stringify(s))}catch(e){}};
+const tl=u=>st.lang==="ar"?(TY_AR[u.t]||u.t):u.t;
+const dateTxt=iso=>{const [y,m,d]=iso.split("-");return new Date(+y,m-1,+d).toLocaleDateString(st.lang==="ar"?"ar-AE-u-nu-latn":"en-GB",{day:"numeric",month:"short",year:"numeric"})};
+const wa=(num,text)=>"https://wa.me/"+(num||"")+"?text="+encodeURIComponent(text);
+let tt;function toast(s){const t=$("#toast");t.textContent=s;t.hidden=false;clearTimeout(tt);tt=setTimeout(()=>t.hidden=true,2600)}
+
+// Search: a unit number, a budget ("2.5M", "900k", "2500000"), a bedroom word, or a project name.
+function parseQ(q){q=q.trim().toLowerCase().replace(/,/g,"").replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d));if(!q)return {};
+  const m=q.match(/^(\d+(?:\.\d+)?)\s*(m|k|mil|million|مليون|الف|ألف)?$/);
+  if(m){const v=parseFloat(m[1]);const unit=m[2];
+    if(unit)return {budget:v*(/^(m|mil|million|مليون)$/.test(unit)?1e6:1e3)};
+    if(v<100&&!U.some(u=>u.no.toLowerCase()===q))return {budget:v*1e6};
+    if(v>=100000)return {budget:v};}
+  return {text:q}}
+function matches(u,f){
+  if(st.proj!=="all"&&u.pid!==st.proj)return false;
+  if(st.beds!=="all"&&u.beds!==st.beds)return false;
+  if(f.budget)return u.price<=f.budget*1.0001||(u.cashp&&u.cashp<=f.budget);
+  if(f.text){const t=f.text;return u.no.toLowerCase()===t||u.no.toLowerCase().startsWith(t)||u.no.toLowerCase().replace("retail-","r")===t
+    ||u.p.name.toLowerCase().includes(t)||u.t.toLowerCase().includes(t)||(u.view||"").toLowerCase().includes(t)}
+  return true}
+
+function unitCard(u){const l=L();
+  const sch=u.sched.map(([pc,en,ar])=>`<tr><td>${pc}% · ${st.lang==="ar"?ar:en}</td><td>AED ${fmt(u.price*pc/100)}</td></tr>`).join("");
+  return `<article class="unit"><div class="r1"><div><div class="no" dir="ltr">${esc(u.no.replace("RETAIL-","Retail "))}</div><div class="ty">${esc(tl(u))}</div>
+    <div class="mt">${[u.floor,u.view,fmt(u.area)+" sq ft"].filter(Boolean).map(esc).join(" · ")}</div></div>
+   <div class="pr"><div class="k">${esc(u.planName)}${u.disc?" · "+l.disc(Math.round(u.disc*100)):""}</div><div class="v num">AED ${fmt(u.price)}</div>${u.disc?`<s class="num">${fmt(u.op)}</s>`:""}</div></div>
+   <div class="pills">${u.cashp?`<span class="pill">${l.cash}: AED ${fmt(u.cashp)}</span>`:""}${u.comm?`<span class="pill c">${l.comm(fmt(u.price*u.comm))}</span>`:""}${u.bonus?`<span class="pill b">${l.bonus(fmt(u.bonus))}</span>`:""}</div>
+   ${sch?`<details><summary>${l.sched}</summary><table class="sch num"><tbody>${sch}</tbody></table></details>`:""}
+   <div class="acts"><button class="send" data-send="${u.pid}|${u.no}">➜ ${l.send}</button>
+    ${u.img?`<button data-plan="${u.pid}|${u.no}">${l.fp}</button>`:""}${u.floorLink?`<a href="${esc(u.floorLink)}" target="_blank" rel="noopener">${l.floor} ↗</a>`:""}
+    <a class="hold" href="${esc(wa(SAM,l.holdMsg(u,(broker()||{}).name)))}" target="_blank" rel="noopener">${l.hold}</a></div></article>`}
+
+function renderBroker(){const l=L();document.documentElement.lang=st.lang;document.documentElement.dir=l.dir;
+  const f=parseQ(st.q);
+  const pool=U.filter(u=>matches(u,{...f}));
+  const bedKeys=["studio","1","2","3","4","retail"].filter(k=>U.some(u=>u.beds===k));
+  const cnt=k=>U.filter(u=>matches(u,f)&&(st.proj==="all"||u.pid===st.proj)&&(k==="all"||u.beds===k)).length;
+  const news=D.news.length?`<section class="news"><div class="k">${l.news}</div>${D.news.map(n=>`<div><span class="mt">${esc(dateTxt(n.date))}</span> · ${n.kind==="sold"?`<b class="s">${l.sold}</b>`:`<b class="n">${l.added}</b>`} · ${esc(n.text)}</div>`).join("")}</section>`:"";
+  const groups=D.projects.map(p=>{const us=pool.filter(u=>u.pid===p.id).sort((a,b)=>a.price-b.price);if(!us.length)return "";
+    return `<section class="group"><div class="gh"><div><h2>${esc(p.name)}</h2><div class="sub">${esc(p.area)}${p.handover?" · "+esc(p.handover):""} · ${l.n(us.length)}</div></div>${p.page?`<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.pageLabel)} ↗</a>`:""}</div>
+      <div class="offer">${p.offer.map((o,i)=>`<span class="${i===0?"hot":""}">${esc(o)}</span>`).join("")}${p.old?`<span class="old">${esc(l.old(dateTxt(p.listDate)))}</span>`:""}</div>
+      <div class="list">${us.map(unitCard).join("")}</div></section>`}).join("");
+  $("#app").innerHTML=`<header class="top"><div class="wrap"><div class="bar"><div class="logo">IMAN<small>DEVELOPERS</small></div>
+    <div class="tb"><button id="meb">${l.me}</button><button id="lang">${l.other}</button></div></div>
+    <div class="me"><img src="${D.base}img/sam-jabr.jpg" alt="Sam Jabr"><div><h1>Sam Jabr</h1><p>${l.sub} · <a href="https://wa.me/${SAM}" dir="ltr">+971 50 175 2771</a></p><p>${l.upd(dateTxt(D.date))}</p></div></div></div></header>
+   <main class="wrap">${news}
+    <div class="search"><div class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" value="${esc(st.q)}" placeholder="${l.ph}" autocomplete="off" enterkeyhint="search"><button id="qc" ${st.q?"":"hidden"}>${l.clear}</button></div>
+     <div class="chips" id="pchips">${[["all",l.all]].concat(D.projects.map(p=>[p.id,p.short])).map(([k,t])=>`<button class="chip" data-proj="${k}" aria-pressed="${st.proj===k}">${esc(t)}</button>`).join("")}</div>
+     <div class="chips" id="bchips">${[["all",l.all]].concat(bedKeys.map(k=>[k,l.beds[k]])).map(([k,t])=>`<button class="chip" data-beds="${k}" aria-pressed="${st.beds===k}">${esc(t)}<i>${cnt(k)}</i></button>`).join("")}
+       ${[1.5,2.5,3,4,8].map(v=>`<button class="chip" data-budget="${v}">${l.upTo(v+"M")}</button>`).join("")}</div>
+     <div class="count"><span><b class="num">${pool.length}</b> ${l.n(pool.length).replace(/^\d+\s*/,"")}${f.budget?" · "+l.upTo("AED "+mill(f.budget)):""}</span>${st.q||st.beds!=="all"||st.proj!=="all"?`<button id="rs">${l.reset}</button>`:""}</div></div>
+    ${groups||`<div class="empty">${l.none}</div>`}
+    <div class="tools">${[[D.links.fp113,l.t113],[D.links.retail,l.tret],[D.links.mkt,l.tmkt],["https://wa.me/"+SAM+"?text="+encodeURIComponent("Hi Sam, please send me today's IMAN availability PDF."),l.tpdf]].map(([h,[a,b]])=>`<a href="${esc(h)}" target="_blank" rel="noopener">${a}<small>${b}</small></a>`).join("")}</div>
+    <p class="foot">${l.foot}<br><b>Sam Jabr</b> · Senior Sales Manager · IMAN Developers · <span dir="ltr">+971 50 175 2771</span></p></main>`;
+  const qi=$("#q");qi.oninput=()=>{st.q=qi.value;const pos=qi.selectionStart;renderBroker();const n=$("#q");n.focus();try{n.setSelectionRange(pos,pos)}catch(e){}};
+  $("#qc").onclick=()=>{st.q="";renderBroker()};
+  if($("#rs"))$("#rs").onclick=()=>{st.q="";st.beds="all";st.proj="all";renderBroker()};
+  $("#lang").onclick=()=>{st.lang=st.lang==="en"?"ar":"en";save();renderBroker()};
+  $("#meb").onclick=()=>askMe(null);
+}
+document.addEventListener("click",e=>{
+  const c=e.target.closest("[data-proj],[data-beds],[data-budget],[data-send],[data-plan]");if(!c)return;
+  if(c.dataset.proj){st.proj=c.dataset.proj;renderBroker()}
+  else if(c.dataset.beds){st.beds=c.dataset.beds;renderBroker()}
+  else if(c.dataset.budget){st.q=c.dataset.budget+"M";renderBroker()}
+  else if(c.dataset.plan){const u=byKey[c.dataset.plan];$("#dt").textContent=`${u.p.name} · ${u.no}`;$("#dbody").innerHTML=`<img src="${esc(D.base+u.img)}" alt="">`;$("#dlg").showModal()}
+  else if(c.dataset.send){const u=byKey[c.dataset.send];broker()?sendClient(u):askMe(u)}
+});
+// Ask once for the broker's name and number; they go on the client page so the client contacts the broker.
+function askMe(u){const l=L(),me=broker()||{};
+  $("#dt").textContent=l.me;
+  $("#dbody").innerHTML=`<p class="note">${l.meNote}</p><label>${l.meName}</label><input id="mn" value="${esc(me.name||"")}" autocomplete="name">
+   <label>${l.mePhone}</label><input id="mp" value="${esc(me.phone||"")}" inputmode="tel" placeholder="+971 5x xxx xxxx" autocomplete="tel"><button class="go" id="ms">${u?l.save:"OK"}</button>`;
+  $("#dlg").showModal();
+  $("#ms").onclick=()=>{const name=$("#mn").value.trim(),phone=$("#mp").value.replace(/[^\d+]/g,"");if(!name||phone.replace(/\D/g,"").length<8){$("#mn").focus();return}
+    setBroker({name,phone});$("#dlg").close();if(u)sendClient(u);else renderBroker()}}
+function clientLink(u){const me=broker()||{};const q=new URLSearchParams({u:u.pid+"|"+u.no,n:me.name||"",p:(me.phone||"").replace(/\D/g,""),l:st.lang});
+  return location.origin+location.pathname+"?"+q.toString()}
+function sendClient(u){const l=L();
+  const text=l.clMsg({...u,pname:u.p.name,area:u.p.area,tl:tl(u),fa:fmt(u.area),plan:u.planName,pf:fmt(u.price),cash:!!u.cashp,cf:u.cashp?fmt(u.cashp):"",ho:u.p.handover},clientLink(u));
+  if(navigator.share){navigator.share({text}).catch(()=>{})}
+  else{window.open(wa("",text),"_blank","noopener")}
+  try{navigator.clipboard.writeText(text)}catch(e){}}
+
+// Client page: one unit, no commission or bonus, the broker's name and WhatsApp.
+function renderClient(key,name,phone){const u=byKey[key];const l=L();document.documentElement.lang=st.lang;document.documentElement.dir=l.dir;
+  if(!u){$("#app").innerHTML=`<main class="wrap cl"><div class="card" style="margin-top:20px">${st.lang==="ar"?"هالوحدة ما عادت متاحة. تواصل مع مستشارك لوحدة مشابهة.":"This unit is no longer available. Ask your advisor for a similar one."}</div>
+     ${name?`<div class="adv"><div><small>${l.adv.toUpperCase()}</small><b>${esc(name)}</b></div>${phone?`<a href="https://wa.me/${esc(phone)}">${l.call}</a>`:""}</div>`:""}</main>`;return}
+  const f=l.facts;const sch=u.sched.map(([pc,en,ar])=>`<tr><td>${pc}% · ${st.lang==="ar"?ar:en}</td><td>AED ${fmt(u.price*pc/100)}</td></tr>`).join("");
+  document.title=`${u.p.name} · ${u.no}`;
+  $("#app").innerHTML=`<main class="wrap cl"><div class="hero"><img src="${esc(D.base+u.p.image)}" alt="${esc(u.p.name)}"></div>
+   <div class="card"><div class="eb">${esc(u.p.area)} · IMAN Developers</div><h1>${esc(u.p.name)}</h1>
+    <div class="facts"><div><span>${f.type}</span><b>${esc(tl(u))} · ${esc(u.no.replace("RETAIL-","Retail "))}</b></div><div><span>${f.size}</span><b>${fmt(u.area)} sq ft · ${fmt(u.area*0.092903)} m²</b></div>
+     ${u.view?`<div><span>${f.view}</span><b>${esc(u.view)}</b></div>`:""}${u.floor?`<div><span>${f.floor}</span><b>${esc(u.floor)}</b></div>`:""}${u.p.handover?`<div><span>${f.ho}</span><b>${esc(u.p.handover)}</b></div>`:""}</div></div>
+   <div class="card"><div class="eb">${esc(u.planName)}${u.disc?" · "+l.disc(Math.round(u.disc*100)):""}</div><div class="big num">AED ${fmt(u.price)}</div>${u.disc?`<s class="mt num">${l.listp} AED ${fmt(u.op)}</s>`:""}
+    ${sch?`<table class="sch num"><tbody>${sch}</tbody></table>`:""}${u.cashp?`<div class="pill" style="justify-self:start">${l.cash}: AED ${fmt(u.cashp)}</div>`:""}</div>
+   ${u.img?`<div class="card"><img src="${esc(D.base+u.img)}" alt="" style="width:100%;border-radius:10px"></div>`:""}
+   ${name?`<div class="adv"><div><small>${l.adv.toUpperCase()}</small><b>${esc(name)}</b></div>${phone?`<a href="${esc(wa(phone,(st.lang==="ar"?"مرحبا، بخصوص الوحدة ":"Hi, about unit ")+u.no+" · "+u.p.name))}">${l.call}</a>`:""}</div>`:""}
+   <p class="foot">${l.clFoot}</p></main>`}
+
+$("#dx").onclick=()=>$("#dlg").close();
+$("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close()});
+const qs=new URLSearchParams(location.search);
+if(qs.get("l")&&T[qs.get("l")])st.lang=qs.get("l");
+if(qs.get("u"))renderClient(qs.get("u"),qs.get("n")||"",qs.get("p")||"");
+else{const q=qs.get("q");if(q)st.q=q;renderBroker()}
+</script>
+</body>
+</html>

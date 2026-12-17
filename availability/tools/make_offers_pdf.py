@@ -47,8 +47,8 @@ PROJECTS = [
          plan="40/60", disc=0.08, cash=0.22, plans="sierra-by-iman", loc="https://www.google.com/maps?cid=2303450858755146668", mkt=None,
          schedule=[(40, "In instalments during construction", "40% construction"), (60, "On handover", "60% handover")]),
     dict(match="SIERRA RETAIL", key="sierra-retail", name="Sierra by Iman · Retail", area="Motor City", img="assets/sierra-by-iman-main.webp",
-         offer=["4% discount", "40/60 payment plan", "18% off full cash", "7% commission"],
-         plan="40/60", cash=0.18, plans="sierra-by-iman", loc="https://www.google.com/maps?cid=2303450858755146668", mkt=None,
+         offer=["6% discount", "40/60 payment plan", "20% off full cash", "7% commission"],
+         plan="40/60", disc=0.06, cash=0.20, plans="sierra-by-iman", loc="https://www.google.com/maps?cid=2303450858755146668", mkt=None,
          schedule=[(40, "In instalments during construction", "40% construction"), (60, "On handover", "60% handover")]),
 ]
 COMMISSION = 0.07

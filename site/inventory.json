@@ -1,5 +1,5 @@
 {
- "inventoryDate": "2026-12-14",
+ "inventoryDate": "2026-12-17",
  "plans": {
   "unspecified": {
    "label": "Payment plan on request",
@@ -380,10 +380,10 @@
     }
    ],
    "listDate": "2026-10-20",
-   "cash": 0.18,
+   "cash": 0.2,
    "tiles": [
     [
-     "4%",
+     "6%",
      "o1x"
     ],
     [
@@ -391,7 +391,7 @@
      "o2"
     ],
     [
-     "18%",
+     "20%",
      "o4ret"
     ],
     [
@@ -399,7 +399,7 @@
      "o3"
     ]
    ],
-   "discount": 0.04
+   "discount": 0.06
   },
   {
    "id": "15-cascade",
