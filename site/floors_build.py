@@ -18,6 +18,8 @@ PLANS = {"60-40": dict(label="60/40 PAYMENT PLAN", disc=0.04, sched=[[60, "Now"]
 PROJECTS = [
     dict(id="15-cascade", slug="15-cascade", a="15", b="CASCADE", where="Motor City", color="#1597a5", comm=0.05,
          offer="4% off on 60/40 · 14% off full cash · 5% commission"),
+    dict(id="one-sky-park", slug="one-sky-park", a="ONE", b="SKY PARK", where="JVC", color="#2b2f7a", comm=0.05,
+         offer="4% off on 60/40 · 14% off full cash · 5% commission"),
 ]
 
 tpl = open(os.path.join(HERE, "fp113.tpl.html")).read()
@@ -45,7 +47,7 @@ for P in PROJECTS:
             floors.append(dict(id=f["id"], name=f["name"], size=f["size"], img=f"../assets/floors/{P['id']}/floor-{f['id']}.webp", units=units))
     missing = set(live) - {u["no"] for f in floors for u in f["units"]}
     avail = {u["no"]: dict(op=u["op"], view=u["view"]) for u in p["units"] if u["no"] not in missing}
-    name = f"{P['a']} {P['b'].title()}"
+    name = p["name"]
     data = dict(floors=floors, avail=avail, date=p.get("listDate") or inv["inventoryDate"],
                 cfg=dict(name=name, plans=PLANS, comm=P["comm"], offer=P["offer"]))
     s = tpl
