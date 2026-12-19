@@ -1,5 +1,5 @@
 {
- "inventoryDate": "2026-12-17",
+ "inventoryDate": "2026-12-19",
  "plans": {
   "unspecified": {
    "label": "Payment plan on request",
@@ -414,7 +414,7 @@
    "kind": "Residences",
    "units": [
     {
-     "no": "315",
+     "no": "614",
      "floor": "",
      "cat": "Residential",
      "type": "Studio",
@@ -422,10 +422,40 @@
      "suite": 343.91,
      "balcony": 78.9,
      "area": 422.81,
-     "op": 879861.81,
+     "op": 888573.31,
      "plan": "cash",
-     "planImg": "assets/plans/15-cascade-315.webp",
-     "planSrc": "https://drive.google.com/file/d/19GDncASta53oQcwCptb_zy4XN7QXszJZ/view?usp=drivesdk",
+     "planImg": "",
+     "planSrc": "",
+     "status": "Available"
+    },
+    {
+     "no": "904",
+     "floor": "",
+     "cat": "Residential",
+     "type": "Studio",
+     "view": "Pool View",
+     "suite": 392.24,
+     "balcony": 161.46,
+     "area": 553.7,
+     "op": 1083792.6,
+     "plan": "cash",
+     "planImg": "",
+     "planSrc": "",
+     "status": "Available"
+    },
+    {
+     "no": "836",
+     "floor": "",
+     "cat": "Residential",
+     "type": "One Bedroom with study",
+     "view": "Community View",
+     "suite": 735.18,
+     "balcony": 487.5,
+     "area": 1222.67,
+     "op": 1637476.48,
+     "plan": "cash",
+     "planImg": "",
+     "planSrc": "",
      "status": "Available"
     },
     {
@@ -442,39 +472,9 @@
      "planImg": "assets/plans/15-cascade-421.webp",
      "planSrc": "https://drive.google.com/file/d/19aLwGjlX0Z__ZA04qWp48TY2b6tVlW7f/view?usp=drivesdk",
      "status": "Available"
-    },
-    {
-     "no": "433",
-     "floor": "",
-     "cat": "Residential",
-     "type": "Studio",
-     "view": "Community View",
-     "suite": 346.92,
-     "balcony": 89.56,
-     "area": 436.48,
-     "op": 908309.48,
-     "plan": "60-40",
-     "planImg": "assets/plans/15-cascade-433.webp",
-     "planSrc": "https://drive.google.com/file/d/16UbvttId6FwVNmDNragF56UQKhaFMn1w/view?usp=drivesdk",
-     "status": "Available"
-    },
-    {
-     "no": "431",
-     "floor": "",
-     "cat": "Residential",
-     "type": "One Bedroom with study",
-     "view": "Community View",
-     "suite": 683.72,
-     "balcony": 157.69,
-     "area": 841.41,
-     "op": 1553420.14,
-     "plan": "60-40",
-     "planImg": "assets/plans/15-cascade-431.webp",
-     "planSrc": "https://drive.google.com/file/d/1iB5A1qPzPprvXVGYP_LbzvNJ1fRO3_4U/view?usp=drivesdk",
-     "status": "Available"
     }
    ],
-   "listDate": "2026-09-30"
+   "listDate": "2026-12-19"
   },
   {
    "id": "one-park-square",
@@ -564,6 +564,51 @@
    "kind": "Residences",
    "units": [
     {
+     "no": "A101",
+     "floor": "",
+     "cat": "Residential",
+     "type": "One Bedroom",
+     "view": "Pool View",
+     "suite": 640.99,
+     "balcony": 308.92,
+     "area": 949.92,
+     "op": 1468685.23,
+     "plan": "cash",
+     "planImg": "assets/plans/one-sky-park-A101.webp",
+     "planSrc": "https://drive.google.com/file/d/1WiOZxaUaOSwukebHhBsmjNVqvfPBh31w/view?usp=drivesdk",
+     "status": "Available"
+    },
+    {
+     "no": "A507",
+     "floor": "",
+     "cat": "Residential",
+     "type": "One Bedroom",
+     "view": "Marina Skyline",
+     "suite": 651.65,
+     "balcony": 154.79,
+     "area": 806.43,
+     "op": 1363042.17,
+     "plan": "cash",
+     "planImg": "",
+     "planSrc": "",
+     "status": "Available"
+    },
+    {
+     "no": "A115",
+     "floor": "",
+     "cat": "Residential",
+     "type": "Studio",
+     "view": "Pool View",
+     "suite": 363.71,
+     "balcony": 114.53,
+     "area": 478.24,
+     "op": 984982.95,
+     "plan": "cash",
+     "planImg": "",
+     "planSrc": "",
+     "status": "Available"
+    },
+    {
      "no": "A303",
      "floor": "",
      "cat": "Residential",
@@ -592,24 +637,9 @@
      "planImg": "assets/plans/one-sky-park-A305.webp",
      "planSrc": "https://drive.google.com/file/d/1eyvtz72ivRp0jcEZuPNNADWOaDJrm3HY/view?usp=drivesdk",
      "status": "Available"
-    },
-    {
-     "no": "A101",
-     "floor": "",
-     "cat": "Residential",
-     "type": "One Bedroom",
-     "view": "Pool View",
-     "suite": 640.99,
-     "balcony": 308.92,
-     "area": 949.92,
-     "op": 1468685.23,
-     "plan": "cash",
-     "planImg": "assets/plans/one-sky-park-A101.webp",
-     "planSrc": "https://drive.google.com/file/d/1WiOZxaUaOSwukebHhBsmjNVqvfPBh31w/view?usp=drivesdk",
-     "status": "Available"
     }
    ],
-   "listDate": "2026-09-30"
+   "listDate": "2026-12-19"
   },
   {
    "id": "one-park-central",

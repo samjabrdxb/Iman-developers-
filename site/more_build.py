@@ -27,7 +27,7 @@ for pid in IDS:
   <div class=me>{e(u['view'])} · {fmt(u['area'])} sq ft · {fmt(u['area'] * 0.092903)} m²</div>
   <div class=pr>AED {fmt(u['op'])}</div>
   <table class=sch>{rows}</table>
-  <div class=ac><a class=pl href="../{e(u['planImg'])}" target=_blank rel=noopener>Floor plan</a>
+  <div class=ac>{f'<a class=pl href="../{e(u["planImg"])}" target=_blank rel=noopener>Floor plan</a>' if u.get('planImg') else ''}
    <a class=wa href="{e(wa(f"Hi Sam, is unit {u['no']} at {p['name']} still available?"))}" target=_blank rel=noopener>WhatsApp Sam</a></div></article>""")
     blocks.append(f"""<section class=proj><div class=ph><img src="../{e(p['image'])}" alt="{e(p['name'])}">
   <div><div class=eb>{e(p['area'])} · Handover {e(p['handover'])}</div><h2>{e(p['name'])} <small>by IMAN</small></h2>
