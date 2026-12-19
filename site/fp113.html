@@ -3,39 +3,39 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&display=swap">
 <style>
-/* Layout: espresso header with unit search, offer band, floor and type filters, the floor drawing with every unit
-   coloured by type (sold units greyed), a floor summary beside it, then the unit table. Tapping a unit opens its plan. */
+/* Layout: plain white header with unit search, offer line, floor and type filters, the floor drawing with every unit
+   coloured by type (sold units greyed), a floor summary beside it, then the unit table. Tapping a unit opens its plan.
+   Always white, like Sam's other pages, with 113's bronze as the one light accent (--c). */
 :root{
-  --ink:#2a1f17; --ink-2:#3a2c21; --bronze:#a8763e; --bronze-2:#c4955a; --gold:#d9b27c;
-  --bg:#f6f1e9; --surface:#ffffff; --line:#e3d6c2; --muted:#8a7560; --chip:#efe6d8; --on-ink:#f6f1e9; --on-ink-muted:#bfae98;
-  --ok:#2f7a4a; --sold:#b9aea0; --shade:rgba(20,14,10,.62);
-  --f-display:"Marcellus",Georgia,serif; --f-body:"Figtree",system-ui,sans-serif; --r:14px;
+  color-scheme:light; --c:#a8763e;
+  --ink:#141414; --ink-2:#141414; --bronze:#a8763e; --bronze-2:#a8763e; --gold:#a8763e;
+  --bg:#ffffff; --surface:#ffffff; --line:#ececec; --muted:#767676; --chip:#f4f4f4; --soft:#f7f7f7; --on-ink:#141414; --on-ink-muted:#767676;
+  --ok:#1f7a45; --sold:#b9b9b9; --shade:rgba(0,0,0,.6);
+  --f-display:"Figtree",system-ui,sans-serif; --f-body:"Figtree",system-ui,sans-serif; --r:14px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#17120e; --surface:#211a14; --line:#3a2e24; --muted:#b7a48f; --chip:#2c231b; --ink:#f3ebdf; --ok:#7fcf9b; --sold:#6d6257; color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#17120e; --surface:#211a14; --line:#3a2e24; --muted:#b7a48f; --chip:#2c231b; --ink:#f3ebdf; --ok:#7fcf9b; --sold:#6d6257; color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--f-body)}
-h1,h2,h3{font-family:var(--f-display);font-weight:400;margin:0;line-height:1.1}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;margin:0;line-height:1.15;letter-spacing:-.01em}
 button,select,input{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
 .num{font-variant-numeric:tabular-nums}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:16px}
 
-.top{background:#2a1f17;color:var(--on-ink)}
+.top{background:var(--bg);color:var(--ink);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px;flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:10px}
-.brand b{font-family:var(--f-display);font-weight:400;font-size:24px;letter-spacing:.08em}
-.brand b span{color:var(--gold)}
+.brand b{font-family:var(--f-display);font-weight:700;font-size:22px;letter-spacing:.02em;color:var(--c);display:flex;align-items:center;gap:9px}
+.brand b::before{content:"";width:4px;height:20px;border-radius:2px;background:var(--c)}
+.brand b span{color:var(--ink)}
 .brand small{color:var(--on-ink-muted);font-size:13px;letter-spacing:.1em}
 .find{display:flex;gap:6px;flex:1 1 220px;max-width:320px}
-.find input{flex:1;min-width:0;background:#3a2c21;border:1px solid #5a4636;color:var(--on-ink);border-radius:10px;padding:8px 12px}
+.find input{flex:1;min-width:0;background:var(--bg);border:1px solid var(--line);color:var(--ink);border-radius:99px;padding:8px 14px}
 .find input::placeholder{color:var(--on-ink-muted)}
-.find button{background:var(--gold);color:#2a1f17;border:0;border-radius:10px;padding:8px 14px;font-weight:800}
-.band{background:linear-gradient(90deg,#a8763e,#c4955a);color:#fff}
+.find button{background:var(--c);color:#fff;border:0;border-radius:99px;padding:8px 16px;font-weight:700}
+.band{background:var(--soft);color:var(--ink);border-bottom:2px solid var(--c)}
 .band .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;padding-block:9px;font-size:14px}
-.band b{letter-spacing:.16em;font-size:12.5px}
+.band b{letter-spacing:.14em;font-size:12px;color:var(--c)}
 .band span{font-weight:600}
 
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;margin-top:14px;display:grid;gap:10px}
@@ -100,13 +100,13 @@ dialog::backdrop{background:var(--shade)}
 .facts dd{margin:0;font-weight:700}
 .price{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:12px}
 .price .k{font-size:11.5px;letter-spacing:.12em;color:var(--bronze);font-weight:800}
-.price .v{font-family:var(--f-display);font-size:30px;line-height:1.15}
+.price .v{font-family:var(--f-display);font-weight:700;font-size:26px;line-height:1.2}
 .price s{color:var(--muted);font-size:13px}
 .sch{width:100%;margin-top:8px;font-size:13.5px}
 .sch td{padding:5px 0;border-bottom:1px solid var(--line)}
 .sch td:last-child{text-align:end;font-weight:700}
-.bon{margin-top:10px;background:#2a1f17;color:#f6f1e9;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px}
-.bon b{color:var(--gold)}
+.bon{margin-top:10px;background:var(--soft);color:var(--ink);border-left:3px solid var(--c);border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px}
+.bon b{color:var(--c)}
 .soldbox{margin-top:12px;background:var(--chip);border-radius:12px;padding:12px 14px;color:var(--muted);font-weight:600}
 @media (max-width:860px){.main{grid-template-columns:1fr}.side{position:static}.db{grid-template-columns:1fr}.plan text{font-size:40px;stroke-width:8px}}
 </style>

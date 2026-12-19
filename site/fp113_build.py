@@ -18,7 +18,7 @@ assert tpl.count("/*DATA*/") == 1
 page = tpl.replace("/*DATA*/", json.dumps(data, separators=(",", ":")))
 open(os.path.join(HERE, "fp113.html"), "w").write(page)
 head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-        '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'
+        '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n<meta name="color-scheme" content="light">\n'
         '<meta name="description" content="113 Residences by IMAN, Al Sufouh: live availability floor by floor, with Sam Jabr, Senior Sales Manager.">\n'
         '<meta property="og:title" content="113 Residences · Live availability · Sam Jabr">\n'
         '<style>[hidden]{display:none!important}</style>\n</head>\n<body>\n')
