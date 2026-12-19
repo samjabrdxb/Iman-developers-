@@ -1,20 +1,19 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light"><meta name="theme-color" content="#ffffff"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sierra Retail · Sam Jabr</title>
 <meta name="description" content="Live availability of the retail units at Sierra by IMAN, Motor City, with Sam Jabr, Senior Sales Manager.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700;800&display=swap">
 <style>
-:root{--ink:#2a1f17;--bronze:#a8763e;--bronze-2:#c4955a;--gold:#d9b27c;--bg:#f6f1e9;--surface:#fff;--line:#e3d6c2;--muted:#8a7560;--chip:#efe6d8;--ok:#2f7a4a;--shade:rgba(20,14,10,.62)}
-@media (prefers-color-scheme:dark){:root{--bg:#17120e;--surface:#211a14;--line:#3a2e24;--muted:#b7a48f;--chip:#2c231b;--ink:#f3ebdf;--ok:#7fcf9b;color-scheme:dark}}
+:root{--c:#5b6f4e;--ink:#141414;--bronze:#5b6f4e;--bronze-2:#5b6f4e;--gold:#5b6f4e;--bg:#fff;--surface:#fff;--line:#ececec;--muted:#767676;--chip:#f7f7f7;--ok:#2f7a4a;--shade:rgba(20,20,20,.55);color-scheme:light}
 *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,system-ui,sans-serif}
-h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;margin:0;line-height:1.1}
+h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:700;margin:0;line-height:1.1}
 button{font:inherit;color:inherit;cursor:pointer}
 .wrap{max-width:1240px;margin:0 auto;padding-inline:16px}
-.top{background:#2a1f17;color:#f6f1e9} .top .wrap{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-block:14px}
-.top b{font-family:Marcellus,serif;font-weight:400;font-size:24px;letter-spacing:.08em} .top b span{color:var(--gold)} .top small{color:#bfae98;font-size:13px;letter-spacing:.1em}
-.band{background:linear-gradient(90deg,#a8763e,#c4955a);color:#fff} .band .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;padding-block:9px;font-size:14px}
-.band b{letter-spacing:.16em;font-size:12.5px} .band span{font-weight:600}
+.top{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)} .top .wrap{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-block:14px}
+.top b{font-family:Marcellus,serif;font-weight:400;font-size:24px;letter-spacing:.08em;display:inline-flex;align-items:center;gap:10px}.top b:before{content:"";width:4px;height:22px;border-radius:2px;background:var(--c)} .top b span{color:var(--gold)} .top small{color:var(--muted);font-size:13px;letter-spacing:.1em}
+.band{background:var(--chip);color:var(--ink);border-bottom:2px solid var(--c)} .band .wrap{display:flex;gap:8px 18px;flex-wrap:wrap;align-items:center;padding-block:9px;font-size:14px}
+.band b{letter-spacing:.16em;font-size:12.5px;color:var(--c)} .band span{font-weight:600}
 .main{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:14px;margin-top:14px;align-items:start}
 .plan{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
 .plan svg{display:block;width:100%;height:auto;background:#fff;border-radius:8px}
@@ -24,16 +23,16 @@ button{font:inherit;color:inherit;cursor:pointer}
 .legend{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:8px}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
 .side{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:grid;gap:10px;position:sticky;top:10px}
-.side h2{font-size:28px} .side .sub{color:var(--muted);font-size:14px} .side .sub b.av{color:var(--ok)}
+.side h2{font-size:26px;color:var(--c)} .side .sub{color:var(--muted);font-size:14px} .side .sub b.av{color:var(--ok)}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.tile{background:var(--chip);border-radius:10px;padding:8px 10px} .tile b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:24px;line-height:1} .tile span{font-size:12px;color:var(--muted);font-weight:700}
-.tile.hot{background:linear-gradient(135deg,#c4955a,#9a6a33);color:#fff} .tile.hot span{color:#fff}
-.extra{background:#2a1f17;color:#f6f1e9;border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px} .extra b{color:var(--gold)}
+.tile{background:var(--chip);border-radius:10px;padding:8px 10px} .tile b{display:block;font-family:Figtree,sans-serif;font-weight:700;font-size:24px;line-height:1} .tile span{font-size:12px;color:var(--muted);font-weight:700}
+.tile.hot{background:var(--c);color:#fff} .tile.hot span{color:#fff}
+.extra{background:var(--chip);color:var(--ink);border-left:3px solid var(--c);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px} .extra b{color:var(--gold)}
 .links{display:flex;gap:8px;flex-wrap:wrap}
 .btn{display:inline-flex;justify-content:center;align-items:center;border-radius:99px;padding:10px 16px;font-weight:800;text-decoration:none}
 .btn.wa{background:var(--bronze);color:#fff;flex:1} .btn.gh{border:1px solid var(--line);color:inherit}
 .hint{font-size:13px;color:var(--muted);margin:0}
-.tbl{background:var(--surface);border:1px solid var(--line);border-radius:14px;margin-block:14px 10px;overflow:hidden}
+.tbl{background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--c);border-radius:14px;margin-block:14px 10px;overflow:hidden}
 .tbl h3{font-size:22px;padding:12px 14px;border-bottom:1px solid var(--line)}
 .scroll{overflow-x:auto} table{width:100%;border-collapse:collapse;font-size:14px}
 th{text-align:start;font-size:11.5px;letter-spacing:.1em;color:var(--muted);font-weight:800;padding:9px 12px;white-space:nowrap;border-bottom:1px solid var(--line)}
@@ -48,9 +47,9 @@ dialog::backdrop{background:var(--shade)}
 .db img{width:100%;height:auto;background:#fff;border-radius:10px;border:1px solid var(--line)}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:0} .facts dt{font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:800} .facts dd{margin:0;font-weight:700}
 .price{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:12px}
-.price .k{font-size:11.5px;letter-spacing:.12em;color:var(--bronze);font-weight:800} .price .v{font-family:Marcellus,serif;font-size:30px;line-height:1.15} .price s{color:var(--muted);font-size:13px}
+.price .k{font-size:11.5px;letter-spacing:.12em;color:var(--bronze);font-weight:800} .price .v{font-family:Figtree,sans-serif;font-weight:700;font-size:30px;line-height:1.15} .price s{color:var(--muted);font-size:13px}
 .sch{width:100%;margin-top:8px;font-size:13.5px;border-collapse:collapse} .sch td{padding:5px 0;border-bottom:1px solid var(--line)} .sch td:last-child{text-align:end;font-weight:700}
-.bon{margin-top:10px;background:#2a1f17;color:#f6f1e9;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px} .bon b{color:var(--gold)}
+.bon{margin-top:10px;background:var(--chip);color:var(--ink);border-left:3px solid var(--c);border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px} .bon b{color:var(--gold)}
 .soldbox{margin-top:12px;background:var(--chip);border-radius:12px;padding:12px 14px;color:var(--muted);font-weight:600}
 @media (max-width:860px){.main{grid-template-columns:1fr}.side{position:static}.db{grid-template-columns:1fr}.plan text{font-size:56px;stroke-width:12px}}
 </style></head><body>
@@ -59,7 +58,7 @@ dialog::backdrop{background:var(--shade)}
 <main class=wrap>
  <div class=main>
   <section class=plan><svg id=svg role=img aria-label="Ground floor retail plan"></svg>
-   <div class=legend><span><i style="background:#e3a12f;opacity:.7"></i>Available</span><span><i style="background:repeating-linear-gradient(45deg,#d9d2c8 0 3px,#b9aea0 3px 5px)"></i>Sold</span><span>Road 20.40 m at the top · parking at the front</span></div></section>
+   <div class=legend><span><i style="background:#5b6f4e;opacity:.6"></i>Available</span><span><i style="background:repeating-linear-gradient(45deg,#d9d2c8 0 3px,#b9aea0 3px 5px)"></i>Sold</span><span>Road 20.40 m at the top · parking at the front</span></div></section>
   <aside class=side id=side></aside>
  </div>
  <section class=tbl><h3>Retail units</h3><div class=scroll><table><thead><tr><th>UNIT</th><th>VIEW</th><th class=r>AREA SQ FT</th><th class=r>40/60 PRICE</th><th class=r>FULL CASH</th><th>STATUS</th></tr></thead><tbody id=tbody></tbody></table></div></section>
@@ -68,7 +67,7 @@ dialog::backdrop{background:var(--shade)}
 <dialog id=dlg><div class=dh><h3 id=dt></h3><button type=button id=dx aria-label=Close>×</button></div><div class=db id=dbody></div></dialog>
 <script>
 const D={"units":[{"no":"RETAIL-1","name":"Retail 1","poly":[[986,401],[986,1065],[1193,1068],[1196,433]],"avail":false,"area":2897.97,"op":null,"view":"Roadside View","plan":"../assets/plans/sierra-by-iman-RETAIL-1.webp"},{"no":"RETAIL-2","name":"Retail 2","poly":[[818,353],[818,1065],[985,1068],[985,380]],"avail":true,"area":2873.96,"op":7919913.0,"view":"Roadside View","plan":"../assets/plans/sierra-by-iman-RETAIL-2.webp"},{"no":"RETAIL-3","name":"Retail 3","poly":[[656,349],[656,1065],[818,1068],[818,375]],"avail":true,"area":2987.42,"op":8261387.0,"view":"Roadside View","plan":"../assets/plans/sierra-by-iman-RETAIL-3.webp"},{"no":"RETAIL-4","name":"Retail 4","poly":[[490,310],[490,1054],[656,1056],[656,338]],"avail":true,"area":3075.46,"op":8484112.0,"view":"Roadside View","plan":"../assets/plans/sierra-by-iman-RETAIL-4.webp"},{"no":"RETAIL-5","name":"Retail 5","poly":[[490,324],[352,292],[92,1053],[490,1056]],"avail":true,"area":3933.35,"op":10079595.0,"view":"Roadside View","plan":"../assets/plans/sierra-by-iman-RETAIL-5.webp"}],"size":[1400,1233],"disc":0.06,"cash":0.2,"map":"https://www.google.com/maps?cid=2303450858755146668","date":"2026-12-19"};
-const WA="971501752771",COL="#e3a12f";
+const WA="971501752771",COL="#5b6f4e";
 const fmt=n=>Math.round(n).toLocaleString("en-US");
 const $=s=>document.querySelector(s);
 const waHref=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
