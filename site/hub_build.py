@@ -27,9 +27,9 @@ PROJ = [
          offer=["7% commission", "6% off on 40/60", "20% off full cash", "Extra discount on approval"], page="../sam-jabr-retail/", pageLabel="Ground floor plan", live=True, color="#5b6f4e"),
     # 15 Cascade and One Sky Park (Sam, 19 Dec 2026): 4% off on 60/40, 14% off full cash, 5% commission.
     dict(id="15-cascade", short="15 Cascade", name="15 Cascade", area="Motor City", handover="Q4 2028", image="assets/15-cascade-main.webp",
-         offer=["5% commission", "4% off on 60/40", "14% off full cash"], page="../sam-jabr-15cc-osp/", pageLabel="Unit page", live=True, color="#1597a5", comm=0.05, disc={"60-40": 0.04, "cash": 0.14}),
+         offer=["5% commission", "4% off on 60/40", "14% off full cash"], page="../sam-jabr-15-cascade/", pageLabel="Floor plans", live=True, color="#1597a5", comm=0.05, disc={"60-40": 0.04, "cash": 0.14}),
     dict(id="one-sky-park", short="One Sky Park", name="One Sky Park", area="JVC", handover="Q1 2028", image="assets/one-sky-park-main.webp",
-         offer=["5% commission", "4% off on 60/40", "14% off full cash"], page="../sam-jabr-15cc-osp/", pageLabel="Unit page", live=True, color="#2b2f7a", comm=0.05, disc={"60-40": 0.04, "cash": 0.14}),
+         offer=["5% commission", "4% off on 60/40", "14% off full cash"], page="../sam-jabr-one-sky-park/", pageLabel="Floor plans", live=True, color="#2b2f7a", comm=0.05, disc={"60-40": 0.04, "cash": 0.14}),
     dict(id="one-park-square", short="One Park Square", name="One Park Square", area="JVC", handover="Q2 2028", image="assets/one-park-square-main.webp", offer=[], live=False, color="#6b6b6b"),
 ]
 fp = json.load(open(os.path.join(HERE, "fp113.json")))
