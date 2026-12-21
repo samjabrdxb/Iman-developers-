@@ -17,8 +17,10 @@ Sources: Sam (21 Dec 2026), IMAN's 113 Residences factsheet, project overview an
 - 4 Bedroom Duplex with private pool: 2,509 to 3,250 sq ft, from AED 5.44M
 These are list ("starting") prices from the factsheet before discount; for exact units and prices use the available units list above, which is today's list.
 
-### Amenities
-Leisure pool, rooftop infinity pool, kids pool, splash pad, outdoor kids play area, indoor kids play area, fitness center (Technogym), sauna and steam room, yoga zone, zen garden, clubhouse, outdoor dining area, rooftop BBQ area, leisure seating, double-height signature lobby.
+### Amenities (two amenity levels)
+- First floor: adult swimming pool (leisure pool), kids swimming pool, splash pad for kids, cabanas.
+- Rooftop: infinity pool; clubhouse with a meeting room, coffee shop, billiards and arcade games; indoor and outdoor kids play areas; indoor and outdoor yoga; BBQ area.
+- Also in the building: fitness center with Technogym equipment, sauna and steam room, zen garden, outdoor dining area, leisure seating, double-height signature lobby.
 
 ### Finishes and brands
 - Surfaces by Versace Ceramics (floors and bathroom walls, Bianco Dolomiti / Cuir White), Italian porcelain kitchen countertop and backsplash.
@@ -46,6 +48,6 @@ Leisure pool, rooftop infinity pool, kids pool, splash pad, outdoor kids play ar
 5. Versace Ceramics throughout: the tiles in every apartment, and also in the lobby and common areas, are by Versace Ceramics.
 6. Offices across the road, no homes: opposite 113 is Shahrukhz by Danube, a tower of about 600 offices with no residential units. The owners, CEOs and staff of those companies will look for homes close by, and 113 has the larger 3 bedroom and 4 bedroom duplex homes they want.
 7. Everything close: Jumeirah, Kite Beach, Burj Al Arab, Mall of the Emirates, international schools and hospitals; 1 minute to Sheikh Zayed Road; about 25 minutes to Al Maktoum International Airport (Dubai's new airport).
-8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two amenity levels, on the first floor and on the rooftop, with 15 amenities (listed above).
+8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two full amenity levels: pools, splash pad and cabanas on the first floor, and an infinity pool, clubhouse (meeting room, coffee shop, billiards, arcade games), kids areas, yoga and BBQ on the rooftop.
 All of this supports strong demand for 113, for living and for renting.
 When asked about ROI or rental yield, give these reasons for demand, but never promise a return or quote a yield or rent figure; for numbers, ask Sam.
