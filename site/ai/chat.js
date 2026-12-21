@@ -2,7 +2,7 @@
    Include with: <script src="../ai/chat.js" data-project="15-cascade" data-name="15 Cascade" data-color="#1597a5" defer></script>
    Answers come from the Cloudflare Worker (ai-worker/worker.js). Until AI_URL is set the button stays hidden. */
 (function () {
-  var AI_URL = "";
+  var AI_URL = "https://iman-ai.8hn948ts9j.workers.dev";
   var me = document.currentScript;
   if (!AI_URL || !me) return;
   var project = me.dataset.project, name = me.dataset.name || "this project", color = me.dataset.color || "#141414";
