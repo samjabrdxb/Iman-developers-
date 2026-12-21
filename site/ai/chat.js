@@ -30,7 +30,7 @@
 
   var btn = document.createElement("button");
   btn.type = "button"; btn.className = "aib";
-  btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Ask AI</span>';
+  btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span>Ask about the project</span>';
 
   var panel = document.createElement("div");
   panel.className = "aip"; panel.setAttribute("role", "dialog"); panel.setAttribute("aria-label", "Ask AI about " + name);
@@ -52,7 +52,7 @@
   bubble("a", "مرحبا! فيك تسألني بالعربي كمان.");
   var sug = document.createElement("div");
   sug.className = "ais";
-  ["What's the cheapest unit?", "Show me the payment plans", "What's my commission?", "شو الوحدات المتاحة؟"].forEach(function (t) {
+  ["Why invest in " + name + "?", "What are the amenities?", "What's the cheapest unit?", "شو الوحدات المتاحة؟"].forEach(function (t) {
     var b = document.createElement("button"); b.type = "button"; b.textContent = t;
     b.onclick = function () { ask(t); };
     sug.appendChild(b);
