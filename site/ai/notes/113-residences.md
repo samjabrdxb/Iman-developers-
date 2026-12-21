@@ -33,14 +33,16 @@ These are list ("starting") prices from the factsheet before discount; for exact
 ### Payment
 - Current offer (Sam): 40/60 payment plan, discount up to 6%, 7% commission.
 - 40/60 schedule: 20% within 30 days of booking, 10% within 90 days, 10% at 40% construction, 60% on handover. No bank, no interest.
-- Note: IMAN's printed factsheet shows an older plan (20% booking, 10% in 90 days, 10% at 40%, 10% at 60%, 50% on completion). The current plan is 40/60 as above.
+- Note: IMAN's printed factsheet shows an older plan (20% booking, 10% in 90 days, 10% at 40%, 10% at 60%, 50% on completion). Sam confirmed the current plan is 40/60 as above.
+- Booking: AED 50,000 reserves the unit. The rest of the down payment, 24% (20% of the price plus the 4% Dubai Land Department (DLD) fee), is paid within one to two months.
 
 ### Other
 - UAE 10-year Golden Visa is possible with property from AED 2 million (UAE rules; the buyer should check eligibility).
 - Sam can send floor plans, payment schedules and videos, do an online viewing, and help book remotely.
 - Service charge: estimated about AED 20–22 per sq ft per year (an estimate from Sam, not final; the final figure is set by the developer/RERA).
 - Parking: 1 parking space per apartment. Exceptions with 2 parking spaces: the 3 Bedroom with Study of 2,010 sq ft (e.g. unit 709) and every 4 Bedroom Duplex.
-- Not in these facts yet (send to Sam): booking fee and documents, resale/assignment before handover.
+- Resale before handover (assignment / NOC): the buyer can resell once they have paid 30% of the property price plus the 4% DLD fee, so 34% in total. After that IMAN issues the NOC for the resale.
+- Not in these facts yet (send to Sam): documents needed to book.
 
 ### How Sam sells 113 (use these points when asked "why 113?", "why buy here?" or about demand / ROI)
 1. Location and access first: right on Sheikh Zayed Road, close to Jumeirah, Burj Al Arab, Mall of the Emirates, Palm Jumeirah and Dubai Marina. Very easy to reach and to get anywhere from.
