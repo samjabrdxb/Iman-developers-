@@ -19,8 +19,8 @@ These are list ("starting") prices from the factsheet before discount; for exact
 
 ### Amenities (two amenity levels)
 - First floor: adult swimming pool (leisure pool), kids swimming pool, splash pad for kids, cabanas.
-- Rooftop: infinity pool; clubhouse with a meeting room, coffee shop, billiards and arcade games; indoor and outdoor kids play areas; indoor and outdoor yoga; BBQ area.
-- Also in the building: fitness center with Technogym equipment, sauna and steam room, zen garden, outdoor dining area, leisure seating, double-height signature lobby.
+- Rooftop: infinity pool; clubhouse with a meeting room, coffee shop, billiards and arcade games; indoor and outdoor kids play areas; indoor and outdoor yoga; BBQ area; sky gym (fitness center with Technogym equipment).
+- Also in the building: sauna and steam room, zen garden, outdoor dining area, leisure seating, double-height signature lobby.
 
 ### Finishes and brands
 - Surfaces by Versace Ceramics (floors and bathroom walls, Bianco Dolomiti / Cuir White), Italian porcelain kitchen countertop and backsplash.
@@ -48,6 +48,6 @@ These are list ("starting") prices from the factsheet before discount; for exact
 5. Versace Ceramics throughout: the tiles in every apartment, and also in the lobby and common areas, are by Versace Ceramics.
 6. Offices across the road, no homes: opposite 113 is Shahrukhz by Danube, a tower of about 600 offices with no residential units. The owners, CEOs and staff of those companies will look for homes close by, and 113 has the larger 3 bedroom and 4 bedroom duplex homes they want.
 7. Everything close: Jumeirah, Kite Beach, Burj Al Arab, Mall of the Emirates, international schools and hospitals; 1 minute to Sheikh Zayed Road; about 25 minutes to Al Maktoum International Airport (Dubai's new airport).
-8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two full amenity levels: pools, splash pad and cabanas on the first floor, and an infinity pool, clubhouse (meeting room, coffee shop, billiards, arcade games), kids areas, yoga and BBQ on the rooftop.
+8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two full amenity levels: pools, splash pad and cabanas on the first floor, and an infinity pool, clubhouse (meeting room, coffee shop, billiards, arcade games), kids areas, yoga, sky gym and BBQ on the rooftop.
 All of this supports strong demand for 113, for living and for renting.
 When asked about ROI or rental yield, give these reasons for demand, but never promise a return or quote a yield or rent figure; for numbers, ask Sam.
