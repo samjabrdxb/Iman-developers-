@@ -79,3 +79,11 @@ When Sam asks to update all links and the availability:
 
 PDF tools need `pip install pymupdf playwright qrcode pillow`.
 - 113 Residences 802 is a 3 BR + Maid, the same type as 102 and 502 (Sam, 15 November 2026). IMAN's list calls it "Three Bedroom with Study": correct it whenever a new list is typed in.
+
+## Ask AI button
+
+Project pages (113, Sierra Retail, 15 Cascade, One Sky Park) load `site/ai/chat.js`, an "Ask AI" chat that answers from
+`site/ai/<project>.json`. `python3 site/ai_build.py` builds those files from `site/inventory.json` plus Sam's notes in
+`site/ai/notes/<project>.md`; run it after every availability update. The answers come from a Cloudflare Worker
+(`ai-worker/worker.js`) that holds the Claude API key. The button stays hidden until `AI_URL` in `site/ai/chat.js`
+is set to the Worker's address.

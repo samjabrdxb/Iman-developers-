@@ -96,5 +96,5 @@ for P in PROJECTS:
             '<style>[hidden]{display:none!important}</style>\n</head>\n<body>\n')
     out = os.path.join(HERE, "sam-jabr-" + P["slug"])
     os.makedirs(out, exist_ok=True)
-    open(os.path.join(out, "index.html"), "w").write(head + s + "\n</body>\n</html>\n")
+    open(os.path.join(out, "index.html"), "w").write(head + s + f'\n<script src="../ai/chat.js" data-project="{P["id"]}" data-name="{name}" data-color="{P["color"]}" defer></script>' + "\n</body>\n</html>\n")
     print(f"{name} floors: {len(floors)} floors, {len(avail)} units" + (f", not traced: {sorted(missing)}" if missing else ""))

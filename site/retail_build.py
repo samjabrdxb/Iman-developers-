@@ -131,6 +131,7 @@ $("#svg").addEventListener("click",e=>{const p=e.target.closest("polygon");if(p)
 $("#tbody").addEventListener("click",e=>{const r=e.target.closest("tr[data-no]");if(r)openUnit(r.dataset.no)});
 $("#dx").onclick=()=>$("#dlg").close();$("#dlg").addEventListener("click",e=>{if(e.target.id==="dlg")e.target.close()});
 </script>
+<script src="../ai/chat.js" data-project="sierra-by-iman" data-name="Sierra Retail" data-color="#5b6f4e" defer></script>
 </body></html>
 """
 os.makedirs(os.path.join(HERE, "sam-jabr-retail"), exist_ok=True)

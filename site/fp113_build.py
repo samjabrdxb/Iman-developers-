@@ -23,5 +23,5 @@ head = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
         '<meta property="og:title" content="113 Residences · Live availability · Sam Jabr">\n'
         '<style>[hidden]{display:none!important}</style>\n</head>\n<body>\n')
 os.makedirs(os.path.join(HERE, "sam-jabr-113"), exist_ok=True)
-open(os.path.join(HERE, "sam-jabr-113", "index.html"), "w").write(head + page.replace("assets/fp113/", "../assets/fp113/") + "\n</body>\n</html>\n")
+open(os.path.join(HERE, "sam-jabr-113", "index.html"), "w").write(head + page.replace("assets/fp113/", "../assets/fp113/") + '\n<script src="../ai/chat.js" data-project="113-residences" data-name="113 Residences" data-color="#a8763e" defer></script>' + "\n</body>\n</html>\n")
 print("fp113:", len(known), "units,", len(avail), "available")
