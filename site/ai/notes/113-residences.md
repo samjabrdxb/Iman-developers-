@@ -42,7 +42,7 @@ These are list ("starting") prices from the factsheet before discount; for exact
 - Service charge: estimated about AED 20–22 per sq ft per year (an estimate from Sam, not final; the final figure is set by the developer/RERA).
 - Parking: 1 parking space per apartment. Exceptions with 2 parking spaces: every 3 Bedroom with Study of 2,010 sq ft or more (e.g. units 709, 209, 911 and 410) and every 4 Bedroom Duplex. The 3 Bedroom with Maid units (e.g. 802, 902) have 1 parking space only.
 - Resale before handover (assignment / NOC): the buyer can resell once they have paid 30% of the property price plus the 4% DLD fee, so 34% in total. After that IMAN issues the NOC for the resale.
-- Not in these facts yet (send to Sam): documents needed to book.
+- Documents to book: for a non-resident buyer, the passport only. For a UAE resident buyer, ask Sam.
 
 ### How Sam sells 113 (use these points when asked "why 113?", "why buy here?" or about demand / ROI)
 1. Location and access first: right on Sheikh Zayed Road, close to Jumeirah, Burj Al Arab, Mall of the Emirates, Palm Jumeirah and Dubai Marina. Very easy to reach and to get anywhere from.
