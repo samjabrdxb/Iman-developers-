@@ -39,7 +39,8 @@ These are list ("starting") prices from the factsheet before discount; for exact
 - UAE 10-year Golden Visa is possible with property from AED 2 million (UAE rules; the buyer should check eligibility).
 - Sam can send floor plans, payment schedules and videos, do an online viewing, and help book remotely.
 - Service charge: estimated about AED 20–22 per sq ft per year (an estimate from Sam, not final; the final figure is set by the developer/RERA).
-- Not in these facts yet (send to Sam): parking per unit, booking fee and documents, resale/assignment before handover.
+- Parking: 1 parking space per apartment. Exceptions with 2 parking spaces: the 3 Bedroom with Study of 2,010 sq ft (e.g. unit 709) and every 4 Bedroom Duplex.
+- Not in these facts yet (send to Sam): booking fee and documents, resale/assignment before handover.
 
 ### How Sam sells 113 (use these points when asked "why 113?", "why buy here?" or about demand / ROI)
 1. Location and access first: right on Sheikh Zayed Road, close to Jumeirah, Burj Al Arab, Mall of the Emirates, Palm Jumeirah and Dubai Marina. Very easy to reach and to get anywhere from.
