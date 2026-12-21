@@ -1,11 +1,39 @@
-Source: Sam's 113 Residences landing pages (Dec 2026).
+Sources: Sam (21 Dec 2026), IMAN's 113 Residences factsheet, project overview and apartment specification.
 
-- Building: B + G + 9 floors (basement, ground and 9 floors), 113 residences.
-- Unit types: 2 and 3 bedroom apartments (some with study or maid's room), and 4 bedroom duplexes with private pool. Balconies and terraces.
-- Location: Al Sufouh Gardens, Dubai, facing Al Sufouh Park; about 3 minutes to the beach; between Palm Jumeirah and Dubai Marina, next to Sheikh Zayed Road.
-- Amenities: lagoon pool, rooftop infinity pool, gym, yoga studio.
-- Finishes: Hafele smart locks, European kitchen appliances, premium finishes.
-- Handover: Q2 2029.
-- 40/60 plan: 20% within 30 days of booking, 10% within 90 days of booking, 10% at 40% construction, 60% on handover. No bank, no interest.
-- UAE 10-year Golden Visa is possible with property from AED 2 million (rules set by the UAE authorities; check eligibility).
-- Sam can send floor plans, payment schedules and unit videos, do an online viewing, and help book remotely (no need to fly to Dubai).
+### The project
+- 113 Residences by IMAN Developers, in Sufouh Gardens, a Dubai Holding master community, Al Sufouh, Dubai. Freehold.
+- Low-rise building, B + G + 9 (basement, ground, 9 floors). 113 residential apartments. Limited residential supply in a high-demand area.
+- Community park with dedicated retail. The building faces Al Sufouh Community Park.
+- Handover (completion): Q2 2029.
+- Location pin: https://maps.app.goo.gl/WCMSqZvg8h2uBqjL9
+
+### Driving times
+1 min Sheikh Zayed Road · 1 min Al Sufouh Community Park (facing it) · 3 min Al Sufouh Beach · 4 min Hessa Street · 8 min Palm Jumeirah · 8 min The Greens · 8 min Emirates Golf Club · 10 min Dubai Marina · 10 min Mall of the Emirates · 12 min Burj Al Arab · 18 min Dubai Mall & Downtown · 24 min Dubai International Airport (DXB).
+
+### Unit types and sizes (total area, from the factsheet)
+- 1 Bedroom: 689 to 915 sq ft, from AED 1.8M
+- 2 Bedroom (some with study or maid's room): 1,031 to 1,369 sq ft, from AED 2.56M
+- 3 Bedroom (some with study or maid's room): 1,588 to 2,059 sq ft, from AED 3.65M
+- 4 Bedroom Duplex with private pool: 2,509 to 3,250 sq ft, from AED 5.44M
+These are list ("starting") prices from the factsheet before discount; for exact units and prices use the available units list above, which is today's list.
+
+### Amenities
+Leisure pool, rooftop infinity pool, kids pool, splash pad, outdoor kids play area, indoor kids play area, fitness center (Technogym), sauna and steam room, yoga zone, zen garden, clubhouse, outdoor dining area, rooftop BBQ area, leisure seating, double-height signature lobby.
+
+### Finishes and brands
+- Surfaces by Versace Ceramics (floors and bathroom walls, Bianco Dolomiti / Cuir White), Italian porcelain kitchen countertop and backsplash.
+- Häfele smart door lock, digital intercom, digital thermostat.
+- Kitchen: Teka appliances: gas-on-glass hob, pull-out hood, built-in microwave, built-in oven with grill, built-in dishwasher, built-in refrigerator, free-standing washing machine. Spanish laminate cabinets (Finsa).
+- Floor-to-ceiling windows, built-in wardrobes in bedrooms.
+- Bathrooms: W sanitary ware, wall-hung toilets with soft-close seat, rain shower; some bathrooms have a freestanding bathtub.
+- Apartments are not furnished (kitchen appliances included).
+
+### Payment
+- Current offer (Sam): 40/60 payment plan, discount up to 6%, 7% commission.
+- 40/60 schedule: 20% within 30 days of booking, 10% within 90 days, 10% at 40% construction, 60% on handover. No bank, no interest.
+- Note: IMAN's printed factsheet shows an older plan (20% booking, 10% in 90 days, 10% at 40%, 10% at 60%, 50% on completion). The current plan is 40/60 as above.
+
+### Other
+- UAE 10-year Golden Visa is possible with property from AED 2 million (UAE rules; the buyer should check eligibility).
+- Sam can send floor plans, payment schedules and videos, do an online viewing, and help book remotely.
+- Not in these facts yet (send to Sam): service charge, parking per unit, booking fee and documents, resale/assignment before handover.
