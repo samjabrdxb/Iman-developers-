@@ -44,4 +44,8 @@ Leisure pool, rooftop infinity pool, kids pool, splash pad, outdoor kids play ar
 3. Demand from next door: Dubai Media City and Dubai Internet City are beside the project, with big employers such as Microsoft, Dell and many others. Their staff want to live close to work, so demand for homes here is strong and expected to grow.
 4. Brand new in an established area: Al Sufouh is a mature, settled area where most buildings are older; 113 will be brand new, which stands out for tenants and buyers.
 5. Versace Ceramics throughout: the tiles in every apartment, and also in the lobby and common areas, are by Versace Ceramics.
+6. Offices across the road, no homes: opposite 113 is Shahrukhz by Danube, a tower of about 600 offices with no residential units. The owners, CEOs and staff of those companies will look for homes close by, and 113 has the larger 3 bedroom and 4 bedroom duplex homes they want.
+7. Everything close: Jumeirah, Kite Beach, Burj Al Arab, Mall of the Emirates, international schools and hospitals; 1 minute to Sheikh Zayed Road; about 25 minutes to Al Maktoum International Airport (Dubai's new airport).
+8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two amenity levels, on the first floor and on the rooftop, with 15 amenities (listed above).
+All of this supports strong demand for 113, for living and for renting.
 When asked about ROI or rental yield, give these reasons for demand, but never promise a return or quote a yield or rent figure; for numbers, ask Sam.
