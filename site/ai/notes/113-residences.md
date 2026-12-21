@@ -37,3 +37,11 @@ Leisure pool, rooftop infinity pool, kids pool, splash pad, outdoor kids play ar
 - UAE 10-year Golden Visa is possible with property from AED 2 million (UAE rules; the buyer should check eligibility).
 - Sam can send floor plans, payment schedules and videos, do an online viewing, and help book remotely.
 - Not in these facts yet (send to Sam): service charge, parking per unit, booking fee and documents, resale/assignment before handover.
+
+### How Sam sells 113 (use these points when asked "why 113?", "why buy here?" or about demand / ROI)
+1. Location and access first: right on Sheikh Zayed Road, close to Jumeirah, Burj Al Arab, Mall of the Emirates, Palm Jumeirah and Dubai Marina. Very easy to reach and to get anywhere from.
+2. Only 113 residences: a small, low-rise boutique building; you rarely find a new project this small in Dubai. Fewer units means less competition when renting or reselling.
+3. Demand from next door: Dubai Media City and Dubai Internet City are beside the project, with big employers such as Microsoft, Dell and many others. Their staff want to live close to work, so demand for homes here is strong and expected to grow.
+4. Brand new in an established area: Al Sufouh is a mature, settled area where most buildings are older; 113 will be brand new, which stands out for tenants and buyers.
+5. Versace Ceramics throughout: the tiles in every apartment, and also in the lobby and common areas, are by Versace Ceramics.
+When asked about ROI or rental yield, give these reasons for demand, but never promise a return or quote a yield or rent figure; for numbers, ask Sam.
