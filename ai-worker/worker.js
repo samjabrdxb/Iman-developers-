@@ -5,12 +5,17 @@
 // The page sends {project, messages:[{role, content}]}. The worker loads that project's facts from
 // SITE/ai/<project>.json (built from site/ai/notes/<project>.md and today's availability),
 // asks Claude, and returns {text}.
+//
+// Limit per person: bind a KV namespace to this Worker with the variable name LIMITS
+// (Worker > Settings > Bindings > Add > KV namespace). Each IP address then gets MAX_QUESTIONS a day.
 
 const SITE = "https://samjabrdxb.github.io/Iman-developers-";
 const ALLOWED_ORIGINS = ["https://samjabrdxb.github.io"];
 const MODEL = "claude-opus-5-5";
 const MAX_TURNS = 12;        // messages kept from the conversation
 const MAX_CHARS = 1500;      // longest question accepted
+const MAX_QUESTIONS = 5;     // questions per person (IP address) per day
+const LIMIT_TEXT = "You've reached today's limit of 5 questions. For more details, please WhatsApp Sam: +971 50 175 2771.\nوصلت للحد اليومي (5 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب: +971 50 175 2771";
 
 const RULES = `You are the project assistant on Sam Jabr's IMAN Developers pages. Real-estate brokers and their clients ask you about one project.
 - Answer only from the PROJECT FACTS below. If the answer is not there, say you don't have that detail and suggest asking Sam on WhatsApp (+971 50 175 2771). Never guess prices, sizes, dates, fees, or availability.
@@ -66,6 +71,15 @@ export default {
     while (messages.length && messages[0].role !== "user") messages.shift();
     if (!messages.length || messages[messages.length - 1].role !== "user") return reply({ error: "No question" }, 400, origin);
 
+    // Daily limit per IP address, kept in KV (skipped if no LIMITS binding is set up).
+    const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+    const limitKey = `${new Date().toISOString().slice(0, 10)}:${ip}`;
+    let used = 0;
+    if (env.LIMITS) {
+      used = parseInt(await env.LIMITS.get(limitKey), 10) || 0;
+      if (used >= MAX_QUESTIONS) return reply({ error: LIMIT_TEXT, limit: true }, 429, origin);
+    }
+
     const facts = await loadFacts(project);
     if (!facts) return reply({ error: "Unknown project" }, 404, origin);
 
@@ -98,6 +112,7 @@ export default {
     if (data.stop_reason === "refusal") {
       return reply({ text: "I can't help with that one. Please ask Sam on WhatsApp: +971 50 175 2771." }, 200, origin);
     }
+    if (env.LIMITS) await env.LIMITS.put(limitKey, String(used + 1), { expirationTtl: 60 * 60 * 26 });
     const text = (data.content || []).filter(b => b.type === "text").map(b => b.text).join("\n").trim();
     return reply({ text: text || "Please ask Sam on WhatsApp: +971 50 175 2771." }, 200, origin);
   },

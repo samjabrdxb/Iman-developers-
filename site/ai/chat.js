@@ -8,6 +8,11 @@
   var project = me.dataset.project, name = me.dataset.name || "this project", color = me.dataset.color || "#141414";
   var WA = "971501752771";
   var history = [];
+  var MAX_Q = 5;
+  function showLimit() { bubble("a", "You've reached today's limit of 5 questions. For more details, please WhatsApp Sam."); bubble("a", "وصلت للحد اليومي (5 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب."); }
+  var dayKey = "iman-ai-" + new Date().toISOString().slice(0, 10);
+  function usedToday() { try { return parseInt(localStorage.getItem(dayKey), 10) || 0; } catch (e) { return 0; } }
+  function countOne() { try { localStorage.setItem(dayKey, String(usedToday() + 1)); } catch (e) {} }
   var ar = /[\u0600-\u06FF]/;
 
   var css = document.createElement("style");
@@ -63,6 +68,7 @@
     q = (q || "").trim();
     if (!q || send.disabled) return;
     if (sug.parentNode) sug.remove();
+    if (usedToday() >= MAX_Q) { showLimit(); input.value = ""; input.disabled = send.disabled = true; return; }
     bubble("q", q);
     history.push({ role: "user", content: q });
     var wait = bubble("a wait", "…");
@@ -72,13 +78,17 @@
       .then(function (j) {
         var t = j.text || j.error || "Something went wrong. Please ask Sam on WhatsApp.";
         wait.className = "a"; wait.textContent = t; if (ar.test(t)) wait.dir = "rtl";
-        if (j.text) history.push({ role: "assistant", content: j.text }); else history.pop();
+        if (j.text) { history.push({ role: "assistant", content: j.text }); countOne(); } else history.pop();
+        if (j.limit) { try { localStorage.setItem(dayKey, String(MAX_Q)); } catch (e) {} }
       })
       .catch(function () { wait.className = "a"; wait.textContent = "No connection. Please try again."; history.pop(); })
-      .then(function () { send.disabled = false; box.scrollTop = box.scrollHeight; input.focus(); });
+      .then(function () { var done = usedToday() >= MAX_Q; if (done && !input.disabled) showLimit(); send.disabled = input.disabled = done; box.scrollTop = box.scrollHeight; input.focus(); });
   }
   form.addEventListener("submit", function (e) { e.preventDefault(); ask(input.value); });
-  btn.onclick = function () { panel.classList.add("open"); btn.style.display = "none"; input.focus(); };
+  btn.onclick = function () {
+    panel.classList.add("open"); btn.style.display = "none";
+    if (usedToday() >= MAX_Q && !input.disabled) { showLimit(); input.disabled = send.disabled = true; } else input.focus();
+  };
   panel.querySelector(".aih button").onclick = function () { panel.classList.remove("open"); btn.style.display = ""; };
   document.body.appendChild(btn); document.body.appendChild(panel);
 })();
