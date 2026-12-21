@@ -31,7 +31,7 @@ These are list ("starting") prices from the factsheet before discount; for exact
 - Apartments are not furnished (kitchen appliances included).
 
 ### Payment
-- Current offer (Sam): 40/60 payment plan, discount up to 6%, 7% commission.
+- Current offer (Sam, confirmed 21 Dec 2026): 40/60 payment plan with 6% discount, spot cash (full cash) with 16% discount, 7% commission.
 - 40/60 schedule: 20% within 30 days of booking, 10% within 90 days, 10% at 40% construction, 60% on handover. No bank, no interest.
 - Note: IMAN's printed factsheet shows an older plan (20% booking, 10% in 90 days, 10% at 40%, 10% at 60%, 50% on completion). Sam confirmed the current plan is 40/60 as above.
 - Booking: AED 50,000 reserves the unit. The rest of the down payment, 24% (20% of the price plus the 4% Dubai Land Department (DLD) fee), is paid within one to two months.
