@@ -55,4 +55,25 @@ These are list ("starting") prices from the factsheet before discount; for exact
 7. Everything close: Jumeirah, Kite Beach, Burj Al Arab, Mall of the Emirates, international schools and hospitals; 1 minute to Sheikh Zayed Road; about 25 minutes to Al Maktoum International Airport (Dubai's new airport).
 8. New building with real amenities: the buildings around 113 are older (the latest was handed over in 2016) and most have few or no amenities. 113 has two full amenity levels: pools, splash pad and cabanas on the first floor, and an infinity pool, clubhouse (meeting room, coffee shop, billiards, arcade games), kids areas, yoga, sky gym and BBQ on the rooftop.
 All of this supports strong demand for 113, for living and for renting.
-When asked about ROI or rental yield, give these reasons for demand, but never promise a return or quote a yield or rent figure; for numbers, ask Sam.
+When asked about ROI or rental yield, give these reasons for demand, then use the estimates in "Market comparison and ROI" below. Always say the rents and yields are estimates, not guaranteed. Never promise a return or a future price.
+
+### Market comparison and ROI (IMAN's "113 Residences ROI" agency deck, Dec 2026; for agents, not for public advertising)
+Price per sq ft after the 6% discount: AED 1,880 to 2,444 (list price AED 2,000 to 2,600). Mid-range net average used for comparison: AED 2,162 per sq ft.
+Comparable off-plan projects in Al Sufouh and MJL (Madinat Jumeirah Living), price per sq ft, and how much cheaper 113 is (at AED 2,162):
+- Iconic, Al Sufouh Second, 319 units: AED 3,790. 113 is 43.0% cheaper.
+- Damac Casa, Al Sufouh Second, 409 units: AED 3,050. 113 is 29.1% cheaper.
+- Elara, MJL, 236 units: AED 2,860. 113 is 24.4% cheaper.
+- Cavalli Casa Tower, Al Sufouh Second, 441 units: AED 2,560. 113 is 15.5% cheaper.
+- Riwa, MJL, 244 units: AED 2,440. 113 is 11.4% cheaper.
+- Average: about 25% cheaper than the market. At the entry price (AED 1,880), 113 is 23% to 50% cheaper than every competitor. At the top end (AED 2,444) it is still cheaper than Damac, Iconic, Elara and Cavalli, and about level with Riwa (+0.2%) for larger units. And 113 has only 113 units, against 236 to 441 in the others, with Versace Ceramics finishes included.
+
+Estimated rental yields (net price after 6% discount; rent range from conservative to new-build MJL level):
+- 1BR, 912 sq ft, net AED 1,972,000: rent AED 120K to 135K a year; gross yield 6.1% to 6.8%; net yield 4.6% to 5.3%. Benchmark: new MJL about AED 150 per sq ft a year.
+- 2BR, 1,309 sq ft, net AED 2,830,000: rent AED 170K to 205K a year; gross 6.0% to 7.2%; net 4.5% to 5.6%. Benchmark: MJL 2BR leases AED 170K to 260K.
+- 3BR, 1,587 sq ft, net AED 3,431,000: rent AED 200K to 240K a year; gross 5.8% to 7.0%; net 4.4% to 5.4%. Benchmark: MJL 3BR leases AED 270K to 300K.
+- Al Sufouh area average gross yield (last 12 months): 5.6% to 6.6%. Dubai Marina (luxury), Bayut H1 2026: 5.9%.
+- Net yield = rent after 8% vacancy and management, minus about AED 18 per sq ft service charge, on price plus the 4% DLD fee. Rents are estimates, not guaranteed. Rent starts after handover (Q2 2029).
+
+Capital growth example (2BR, 1,309 sq ft, net AED 2.83M, about AED 181K saved against the list price; illustrative only, not a guarantee):
+- If the value rises 10% by handover: about +AED 283K. If it rises 20%: about +AED 566K.
+- Annual rent at new-build level about AED 205K (7.2% gross), conservative AED 170K (6.0%).
