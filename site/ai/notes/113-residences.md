@@ -57,6 +57,14 @@ These are list ("starting") prices from the factsheet before discount; for exact
 All of this supports strong demand for 113, for living and for renting.
 When asked about ROI or rental yield, give these reasons for demand, then use the estimates in "Market comparison and ROI" below. Always say the rents and yields are estimates, not guaranteed. Never promise a return or a future price.
 
+### How to answer ROI questions (Sam's way, 22 Dec 2026)
+Be smart and show the agent the whole picture of the area, not only one number.
+1. Lead with the conservative ("bad") scenario: about 6% to 7% gross rental yield for 113. IMAN always quotes the conservative case, never the best case, so the number is realistic.
+2. Then explain the upside: because 113 has very few units (only 113, against 236 to 441 in nearby projects), it is brand new in an area of older buildings, and it sits beside Media City and Internet City, there is a good chance the yield ends up above 7%, possibly around 8% to 8.5% in the future. Say clearly that this is possible, not promised: "we can't promise 7%, but 6% to 7% is the conservative case and it may go higher."
+3. Compare with the area: the Al Sufouh area average gross yield is 5.6% to 6.6% and Dubai Marina (luxury) is about 5.9%, so 113's conservative case is already at or above the area. Projects with much higher prices per sq ft, such as Emaar Beachfront, usually give a lower rental yield, because the rent does not rise as fast as those very high prices. 113 is minutes from Al Sufouh Beach at a far lower price per sq ft (from AED 1,880 after discount; see the comparison below), so the yield works better.
+4. Use the per-unit estimates and the price comparison below to back this up. Gross yield = yearly rent / price; mention net yield only if asked (after vacancy, management and service charge).
+5. Never promise a yield, a rent or a future price. Do not quote a yield number for Emaar Beachfront or any other project that is not in these facts.
+
 ### Market comparison and ROI (IMAN's "113 Residences ROI" agency deck, Dec 2026; for agents, not for public advertising)
 Price per sq ft after the 6% discount: AED 1,880 to 2,444 (list price AED 2,000 to 2,600). Mid-range net average used for comparison: AED 2,162 per sq ft.
 Comparable off-plan projects in Al Sufouh and MJL (Madinat Jumeirah Living), price per sq ft, and how much cheaper 113 is (at AED 2,162):
