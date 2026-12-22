@@ -1,12 +1,15 @@
 /* "Ask AI" button for a project page.
    Include with: <script src="../ai/chat.js" data-project="15-cascade" data-name="15 Cascade" data-color="#1597a5" defer></script>
-   Answers come from the Cloudflare Worker (ai-worker/worker.js). Until AI_URL is set the button stays hidden. */
+   Answers come from the Cloudflare Worker (ai-worker/worker.js). The button shows on projects listed in LIVE, or on any project page opened with ?ai=1. */
 (function () {
-  var AI_URL = "";  // Worker: https://iman-ai.8hn948ts9j.workers.dev (hidden for now; Sam will say when to turn it on)
-  // Private preview for Sam: add ?ai=1 to the page link.
-  if (!AI_URL && /[?&]ai=1\b/.test(location.search)) AI_URL = "https://iman-ai.8hn948ts9j.workers.dev";
+  var WORKER = "https://iman-ai.8hn948ts9j.workers.dev";
+  // Projects where the button is live for everyone (Sam turned on 113 on 22 Dec 2026).
+  var LIVE = ["113-residences"];
   var me = document.currentScript;
-  if (!AI_URL || !me) return;
+  if (!me) return;
+  // Other projects: private preview for Sam only, by adding ?ai=1 to the page link.
+  var AI_URL = (LIVE.indexOf(me.dataset.project) >= 0 || /[?&]ai=1\b/.test(location.search)) ? WORKER : "";
+  if (!AI_URL) return;
   var project = me.dataset.project, name = me.dataset.name || "this project", color = me.dataset.color || "#141414";
   var WA = "971501752771";
   var history = [];
