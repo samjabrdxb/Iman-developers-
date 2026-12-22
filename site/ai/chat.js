@@ -13,8 +13,8 @@
   var project = me.dataset.project, name = me.dataset.name || "this project", color = me.dataset.color || "#141414";
   var WA = "971501752771";
   var history = [];
-  var MAX_Q = 5;
-  function showLimit() { bubble("a", "You've reached today's limit of 5 questions. For more details, please WhatsApp Sam."); bubble("a", "وصلت للحد اليومي (5 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب."); }
+  var MAX_Q = 3;
+  function showLimit() { bubble("a", "You've reached today's limit of 3 questions. For more details, please WhatsApp Sam."); bubble("a", "وصلت للحد اليومي (3 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب."); }
   var dayKey = "iman-ai-" + new Date().toISOString().slice(0, 10);
   function usedToday() { try { return parseInt(localStorage.getItem(dayKey), 10) || 0; } catch (e) { return 0; } }
   function countOne() { try { localStorage.setItem(dayKey, String(usedToday() + 1)); } catch (e) {} }

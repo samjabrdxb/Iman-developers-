@@ -14,8 +14,8 @@ const ALLOWED_ORIGINS = ["https://samjabrdxb.github.io"];
 const MODEL = "claude-opus-5-5";
 const MAX_TURNS = 12;        // messages kept from the conversation
 const MAX_CHARS = 1500;      // longest question accepted
-const MAX_QUESTIONS = 5;     // questions per person (IP address) per day
-const LIMIT_TEXT = "You've reached today's limit of 5 questions. For more details, please WhatsApp Sam: +971 50 175 2771.\nوصلت للحد اليومي (5 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب: +971 50 175 2771";
+const MAX_QUESTIONS = 3;     // questions per person (IP address) per day
+const LIMIT_TEXT = "You've reached today's limit of 3 questions. For more details, please WhatsApp Sam: +971 50 175 2771.\nوصلت للحد اليومي (3 أسئلة). لمعلومات أكتر تواصل مع سام على واتساب: +971 50 175 2771";
 
 const RULES = `You are the project assistant on Sam Jabr's IMAN Developers pages. Real-estate brokers and their clients ask you about one project.
 - Answer only from the PROJECT FACTS below. If the answer is not there, say you don't have that detail and suggest asking Sam on WhatsApp (+971 50 175 2771). Never guess prices, sizes, dates, fees, or availability.
